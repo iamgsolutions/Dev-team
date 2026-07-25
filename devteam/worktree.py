@@ -82,6 +82,24 @@ def commit_all(worktree: Path, message: str, model: str | None = None,
     return True
 
 
+def commit_paths(repo: Path, paths: list[str], message: str) -> bool:
+    """Commit ONLY the given paths; leave the rest of the working tree alone.
+
+    Used to onboard devteam's own files (project memory) into a repo that
+    already existed, without sweeping in whatever the humans had in flight -
+    `commit_all` would do exactly that in an ADOPTED repo. False if there was
+    nothing to commit.
+    """
+    existing = [p for p in paths if (repo / p).exists()]
+    if not existing:
+        return False
+    _git(repo, "add", "-f", "--", *existing)          # -f: track even if ignored
+    if not _git(repo, "diff", "--cached", "--name-only", "--", *existing):
+        return False
+    _git(repo, "commit", "-m", message, "--", *existing)
+    return True
+
+
 def has_changes_vs_base(worktree: Path, base: str = "main") -> bool:
     """True if the worktree produced changes vs the base branch (i.e. the agent
     actually wrote something). Used to catch a brain that returns 'ok' but commits

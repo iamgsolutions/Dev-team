@@ -10,6 +10,7 @@ complement the universal ones (build/05-agent-rules.md).
 from __future__ import annotations
 
 from dataclasses import dataclass
+from pathlib import Path
 
 from .state import Project
 
@@ -156,7 +157,66 @@ def frontend_task(project: Project) -> PhaseTask:
     )
 
 
+def _is_greenfield(project: Project) -> bool:
+    """True if the project was BUILT by the team (it has our own contracts).
+
+    An ADOPTED repo has neither docs/api-contract.md nor docs/PRD.md, so any
+    task written against them is unrunnable by construction.
+    """
+    try:
+        docs = Path(project.path) / "docs"
+        return (docs / "api-contract.md").exists() or (docs / "PRD.md").exists()
+    except (TypeError, OSError):
+        return True   # can't tell -> keep the standard pipeline behaviour
+
+
+def qa_adopted_task(project: Project) -> PhaseTask:
+    """QA for a repo that arrived with its own history (adopted / brownfield).
+
+    There is no PRD and no api-contract.md to test against: the test surface is
+    the repo's OWN documentation and its OWN suite. Demanding contract+PRD here
+    is what made the first Caralyze audit unrunnable - the agent, with nothing
+    it could verify, wandered off and audited the engine instead (2026-07-24).
+    """
+    return PhaseTask(
+        role="qa",
+        task=(
+            f"As a real QA/Tester: audit the repository '{project.name}' (the TARGET REPO "
+            "above) exactly as it is today. It is an EXISTING project adopted by the team: "
+            "it has NO PRD and NO docs/api-contract.md. Do not ask for them, do not invent "
+            "them, and do not audit any other repository. Derive what must work from the "
+            "repo itself:\n"
+            "  1. Read its own docs — README, ROADMAP, BACKLOG, docs/, and "
+            ".project-memory/STATE.md — and list what the project CLAIMS to do.\n"
+            "  2. Find and RUN its own test suite (pytest / npm test / whatever it uses). "
+            "Record the exact numbers, or state clearly why it cannot be run.\n"
+            "  3. Exercise its REAL entry points (CLI commands, endpoints, scripts) — always "
+            "on a temp dir or a copy, never against real data, real state or production.\n"
+            "  4. Contrast what the docs promise with what the code actually does, and check "
+            "the roadmap items marked done are really done.\n"
+            "Produce ./docs/qa-report.md with: what you tested, what happened, and an "
+            "actionable defect list (reproduction steps + severity). Be skeptical: your job "
+            "is to FIND problems. Do NOT fix code: just report."
+        ),
+        acceptance_criteria=[
+            "./docs/qa-report.md exists and is about THIS repo (files, commands and tests that really exist in it)",
+            "it reports the repo's own test-suite result with exact numbers, or why it could not be run",
+            "each defect has reproduction steps and severity",
+            "final verdict: PASS or FAIL with reasons",
+        ],
+        expected_output="./docs/qa-report.md",
+        forbidden=_forbidden(
+            "modifying application code (you only test and report)",
+            "asking for a PRD or an API contract: this repo has none, use its own docs",
+            "running write/destructive commands against real data or shared state — use a temp dir or a copy",
+        ),
+        expected_files=["docs/qa-report.md"],
+    )
+
+
 def qa_task(project: Project) -> PhaseTask:
+    if not _is_greenfield(project):
+        return qa_adopted_task(project)
     return PhaseTask(
         role="qa",
         task=(

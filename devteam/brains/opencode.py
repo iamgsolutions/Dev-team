@@ -17,7 +17,15 @@ def invoke(prompt: str, cwd: Path, timeout_s: int = 1800, model: str | None = No
     model = model or config.DEFAULT_MODELS[config.BRAIN_OPENCODE]
     # Prompt via STDIN: cmd.exe wrappers mangle multiline positional args,
     # which silently breaks --model parsing (verified 2026-06-12).
-    args = ["opencode", "run", "--model", model]
+    #
+    # --dir is MANDATORY, not decoration: `opencode run` starts/attaches to its
+    # own server, and that server resolves the project directory on its own -
+    # it does NOT inherit the subprocess cwd. Without it, opencode registered
+    # the PARENT process's directory (the engine) as the project and every
+    # session ran there: on 2026-07-24 a QA agent audited the devteam engine
+    # instead of the project it was sent to. claude/codex/gemini honor cwd;
+    # opencode needs to be told explicitly.
+    args = ["opencode", "run", "--model", model, "--dir", str(cwd)]
     rc, out, err, dur = run_cli(args, cwd, timeout_s, input_text=prompt)
 
     if rc == -1:

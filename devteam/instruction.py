@@ -21,7 +21,9 @@ class MalformedInstruction(Exception):
 
 
 PREAMBLE = (
-    "You are a coding agent (role: {role}) operating in the dev-team system.\n"
+    "You are a coding agent (role: {role}) working INSIDE one repository, which is\n"
+    "named as TARGET REPO at the top of the TASK block. That repo - not the tooling\n"
+    "that dispatched you - is your subject: read it, test it, change only it.\n"
     "You are STATELESS: everything you need is in the memory files, and everything\n"
     "you do must be written down before finishing. You follow the team's universal\n"
     "rules (see AGENTS.md in the repo): do not go out of scope, do not expose\n"

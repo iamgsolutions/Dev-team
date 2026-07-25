@@ -11,15 +11,16 @@ execute_task() is the ONLY path through which a brain touches a project:
 """
 from __future__ import annotations
 
-import re
 from dataclasses import dataclass
+from pathlib import Path
 
 from . import budget, config, worktree
 from .brains import BrainResult, get_invoker
 from .brains.opencode import invoke_with_fallback
 from .instruction import Instruction
-from .memory import (memory_paths_for_instruction, memory_update_spec,
-                     read_state, snapshot_memory, verify_handoff)
+from .memory import (ensure_memory_committed, memory_paths_for_instruction,
+                     memory_update_spec, read_state, snapshot_memory,
+                     state_sections, sync_memory_to_worktree, verify_handoff)
 from .router import Route, route
 from .state import Project
 
@@ -69,27 +70,64 @@ def execute_task(
                           "premium brains resting; task will retry on a later batch",
                           None, rt.justification)
 
-    state_summary = read_state(project.path)
-    # STATE.md uses the English header "## Current state" (new projects); legacy
-    # adopted projects may still carry the Spanish "## Estado actual" - accept both.
-    _state_section = re.split(r"##\s*(?:Current state|Estado actual)", state_summary, maxsplit=1)[-1]
-    current_state = (_state_section.split("##", 1)[0].strip()
-                     or f"phase {project.state}")[:600]
+    # THE TARGET REPO IS PINNED FIRST. The worktree must exist before the
+    # instruction is built so the agent can be told, in ABSOLUTE paths, which
+    # repo it is working on. (Post-mortem 2026-07-24: the prompt named no repo
+    # at all - only "the dev-team system" - and a QA agent spent two attempts
+    # auditing the ENGINE instead of the project it was sent to.)
+    ensure_memory_committed(project.path)   # so the worktree inherits the memory
+    wt_path, branch = worktree.create(project.path, f"{role}-{task[:30]}")
+    sync_memory_to_worktree(project.path, wt_path)   # safety net if git couldn't
+
+    # STATE.md headers are English for new projects and may be Spanish for
+    # legacy adopted ones; state_sections() accepts both and survives the repo's
+    # own docs being embedded in the summary.
+    project_summary, current_state = state_sections(read_state(project.path))
+    current_state = current_state[:600] or f"phase {project.state}"
+    # The summary is what tells the agent WHAT the project is. Dropping it (the
+    # old executor kept only 'Current state') left "dev-team" as the only proper
+    # noun in the whole prompt.
+    project_summary = project_summary[:500]
+
+    is_engine = Path(project.path).resolve() == config.ENGINE_ROOT.resolve()
+    target_block = (
+        f"TARGET REPO: {project.name} — {wt_path}\n"
+        f"That directory is the ONLY repository you may read or modify. Every relative "
+        f"path in this task ('./docs/...', './README.md') resolves INSIDE it, and your "
+        f"deliverables must be written there. If you find yourself in another directory, "
+        f"you are in the wrong repo: stop and go back to {wt_path}.\n"
+    )
+    if not is_engine:
+        target_block += (
+            f"The devteam engine ({config.ENGINE_ROOT}) is the orchestrator that sent you "
+            f"this task, NOT your subject: never read it as if it were the project, never "
+            f"modify it, never run its CLI.\n"
+        )
+    forbidden_list = list(forbidden or ["the system configuration", "other projects",
+                                        "credentials and secrets"])
+    if not is_engine:
+        forbidden_list.append(f"anything outside {wt_path}, in particular the devteam "
+                              f"engine at {config.ENGINE_ROOT}")
+
+    read_first = memory_paths_for_instruction(wt_path, absolute=True)
+    if (wt_path / "BRIEF.md").exists():
+        read_first.append(str(wt_path / "BRIEF.md"))   # adopted repos have no BRIEF
 
     instr = Instruction(
         role=role,
-        read_first=memory_paths_for_instruction(project.path) + ["./BRIEF.md"],
-        current_state=current_state,
-        task=task,
+        read_first=read_first,
+        current_state=(f"You are working on the repo {wt_path} (project {project.name}).\n"
+                       + (f"What this project is: {project_summary}\n" if project_summary else "")
+                       + current_state),
+        task=target_block + "\n" + task,
         acceptance_criteria=acceptance_criteria,
         expected_output=expected_output,
         model_info=f"{rt.brain} / {rt.model or 'default'} ({rt.justification})",
         budget_note=(f"${budget.remaining(project):.2f} remaining of "
                      f"${project.budget_cap_usd:.2f}; do not exceed it"),
-        forbidden=forbidden or ["the system configuration", "other projects",
-                                "credentials and secrets"],
+        forbidden=forbidden_list,
         gates=gates or ["the code must run without errors"],
-        memory_updates=memory_update_spec(),
+        memory_updates=memory_update_spec(wt_path),
     )
     # pre-installed role knowledge (skill pack) - senior craft for every agent,
     # tailored to the project type (web/api/mobile)
@@ -97,7 +135,6 @@ def execute_task(
     instr.skills_pack = load_for_role(role, getattr(project, "project_type", None))
     prompt = instr.build()  # raises MalformedInstruction if blocks missing
 
-    wt_path, branch = worktree.create(project.path, f"{role}-{task[:30]}")
     try:
         # snapshot the WORKTREE memory BEFORE invoking - the agent works in the
         # worktree, not the main checkout. (audit fix: was snapshotted after

@@ -95,4 +95,22 @@ def adopt_project(
     project.history.append({"event": "adopted", "note": f"estado inicial {project.state}"})
     project.save()
     registry_add(project)
+
+    # Commit the onboarding files. A git worktree only materializes COMMITTED
+    # files: while these stayed untracked, every task landed in a worktree with
+    # no memory, no AGENTS.md and no STANDARDS.md - the agent had nothing to
+    # orient itself with (Caralyze QA, 2026-07-24). Only these paths are
+    # committed: the humans' work in progress is left exactly as it was.
+    from . import worktree
+    try:
+        worktree.commit_paths(
+            path,
+            [f"{config.PROJECT_MEMORY_DIR}/STATE.md",
+             f"{config.PROJECT_MEMORY_DIR}/NOTES.md",
+             ".gitignore", "AGENTS.md", "docs/STANDARDS.md"],
+            "chore(devteam): onboard project (memory, agent rules, standards)",
+        )
+    except worktree.GitError:
+        pass   # adoption still succeeded; executor re-tries before each task
+
     return project

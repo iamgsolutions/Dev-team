@@ -39,3 +39,11 @@ def test_complete_instruction_contains_four_blocks():
 def test_missing_any_block_raises(missing):
     with pytest.raises(MalformedInstruction):
         full_instruction(**missing).build()
+
+
+def test_instruction_makes_a_session_autonomous_and_bounded():
+    text = full_instruction().build()
+    assert "== AUTONOMOUS SESSION ==" in text
+    assert "Do not request incremental steering" in text
+    assert "all acceptance criteria have evidence" in text
+    assert "Stop and report BLOCKED only" in text

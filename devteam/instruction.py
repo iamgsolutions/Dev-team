@@ -31,6 +31,16 @@ PREAMBLE = (
 )
 
 
+AUTONOMOUS_SESSION = (
+    "== AUTONOMOUS SESSION ==\n"
+    "Work independently through this one task. Do not request incremental steering: "
+    "use the repository, task and acceptance criteria as your source of truth.\n"
+    "The session goal is satisfied only when all acceptance criteria have evidence "
+    "from files, commands or test output — not from your own assertion.\n"
+    "Stop and report BLOCKED only if a required human decision, credential, external "
+    "commitment, production action, or genuinely untestable behavior prevents progress.\n"
+)
+
 @dataclass
 class Instruction:
     role: str
@@ -66,7 +76,7 @@ class Instruction:
                 "instruction is missing mandatory blocks: " + "; ".join(missing)
             )
 
-        lines: list[str] = [PREAMBLE.format(role=self.role), ""]
+        lines: list[str] = [PREAMBLE.format(role=self.role), "", AUTONOMOUS_SESSION, ""]
 
         lines += ["== ORIENTATION ==", "Before doing anything, read in this order:"]
         lines += [f"  {i+1}. {p}" for i, p in enumerate(self.read_first)]

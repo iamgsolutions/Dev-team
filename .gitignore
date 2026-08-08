@@ -1,5 +1,8 @@
 # runtime state - never commit
-data/
+# Anchored (leading slash): unanchored `data/` would also swallow any future `tests/data/`
+# fixtures dir at any depth, silently — the exact bug that ate a source folder in another
+# MG repo on 2026-08-07. Root-only is what "runtime state" means here.
+/data/
 *.log
 
 # python

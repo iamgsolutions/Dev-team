@@ -31,21 +31,27 @@ Elijo formulario y no landing porque con 300 € necesitamos volumen de datos r�
 
 **Ubicación:** España. **Edad:** 27-60. **Público:** Advantage+ con sugerencias (propietarios de pequeñas empresas, emprendimiento, marketing digital, WordPress). **Ubicaciones:** Advantage+ (manda Reels y Stories en IG/FB).
 
-### Fase 1 · Test de hooks (días 1-7) · ~140 €
+### Frío (TOFU) · test de hooks (días 1-7) · 126 €
 
 Campaña con presupuesto por conjunto (ABO), así cada ángulo recibe dinero aunque Meta prefiera otro.
 
 | Conjunto | Ángulo | Creativos | Presupuesto |
 |---|---|---|---|
-| 1 | Dolor / visibilidad | AD01-AD05 | 6,5 €/día |
-| 2 | Precio / comparación | AD06-AD10 | 6,5 €/día |
-| 3 | IA, curiosidad y llamada a sectores | AD11-AD15 | 6,5 €/día |
+| TOFU 1 | Dolor / visibilidad | AD01-AD05 | 6 €/día |
+| TOFU 2 | No somos una agencia | AD06-AD10 | 6 €/día |
+| TOFU 3 | Precio | AD11-AD15 | 6 €/día |
 
-### Fase 2 · Escalar ganadores (días 8-14) · ~160 €
+### Frío (TOFU) · escalar (días 8-14) · 119 €
 
-- **Ganadores** (los 3-5 mejores por coste por lead cualificado) → conjunto nuevo a **15 €/día** durante 7 días (≈105 €).
-- **Retargeting** a **5 €/día** (≈55 €): gente que vio el 50 % de cualquier vídeo o interactuó con la página o Instagram en 30 días. Le enseñamos el cuerpo C completo (la demo por dentro) y, si ya tenemos, un caso real.
-- Si algún conjunto entero ha fallado, sustituimos sus creativos por los de reserva (AD16-AD20).
+Los 3-5 mejores por coste por lead cualificado, en un conjunto nuevo a **17 €/día**. Los hooks que fallen se sustituyen por otros de la misma etapa (ver reserva en `CREATIVOS.md`): las frases ya están grabadas.
+
+### Retargeting (MOFU + BOFU) · días 5-14 · 50 €
+
+**5 €/día** a quien vio el 50 % de cualquier vídeo o interactuó con la página o Instagram en 30 días (excluyendo a quien ya envió el formulario).
+- **Consideración (MOFU), AD16-AD21:** cómo funciona, agencia vs AutoAd y objeciones.
+- **Decisión (BOFU), AD22-AD25:** oferta clara y última llamada.
+
+Empieza el día 5 porque antes el público es demasiado pequeño.
 
 ## 3. Reglas para apagar o subir (las aplico yo cada día)
 
@@ -92,11 +98,16 @@ Investigación de palabras clave + redacción + publicación automática con IA.
 Puesta en marcha 199 € (pago único). IVA no incluido.
 👉 Rellena el formulario y te lo enseño funcionando.
 
-**Texto principal 3 · Corto**
+**Texto principal 3 · No somos una agencia**
+No somos una agencia de marketing.
+No te cobramos horas de personas ni te mandamos informes que nadie entiende: AutoAd son agentes de IA que publican artículos SEO en tu web cada día, y los ves el mismo día.
+👉 Desde 99 €/mes (3 artículos al día). Demo de 15 minutos con tu web.
+
+**Texto principal 4 · Corto**
 3 artículos SEO al día en tu web. Sin escribir ni una línea. Desde 99 €/mes.
 👉 Demo de 15 min.
 
-**Titulares:** «90 artículos SEO al mes por 99 €» · «Tu web publicando sola en Google» · «Demo de 15 min con tu web»
+**Titulares:** «90 artículos SEO al mes por 99 €» · «Tu web publicando sola en Google» · «No es una agencia. Es un sistema» · «Demo de 15 min con tu web»
 **Botón:** Más información
 
 ## 6. Después del lead (aquí se gana o se pierde el CAC)
@@ -111,8 +122,9 @@ Puesta en marcha 199 € (pago único). IVA no incluido.
 | Día | Qué |
 |---|---|
 | D-3 | Me pasas los clips + grabaciones de pantalla |
-| D-2 | Te entrego los 15 vídeos editados para revisar |
+| D-2 | Te entrego los 25 vídeos editados para revisar |
 | D-1 | Cambios + monto campaña, formulario y píxel |
-| D1-D7 | Fase 1 (test) |
-| D8-D14 | Fase 2 (escalar + retargeting) |
+| D1-D7 | Test de hooks en frío |
+| D5-D14 | Retargeting (consideración y decisión) |
+| D8-D14 | Escalar ganadores en frío |
 | D15 | Informe: CAC, leads, demos, clientes por creativo |

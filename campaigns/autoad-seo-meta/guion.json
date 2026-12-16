@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 3,
   "producto": {
     "nombre": "AutoAd SEO",
     "que_es": "Agentes de IA que investigan palabras clave, redactan y publican cada día artículos optimizados en la web del cliente.",
@@ -22,505 +22,1153 @@
   },
   "lineas": [
     {
-      "id": "H01",
-      "bloque": "hook",
-      "texto": "Si tu cliente te busca en Google y no apareces, ese cliente se lo lleva tu competencia.",
-      "nota": "Serio, directo a cámara. Pausa corta antes de 'tu competencia'.",
-      "grafico": "Mockup de resultados de Google: 3 competidores arriba, tu web tachada en rojo en la página 2."
+      "id": "T01",
+      "bloque": "hook_tofu",
+      "texto": "Si tu cliente te busca en Google y no sales, se va con tu competencia.",
+      "nota": "Serio, directo a cámara.",
+      "grafico": "Resultados de Google: 3 competidores arriba, tu web tachada en página 2.",
+      "tipo": "dolor"
     },
     {
-      "id": "H02",
-      "bloque": "hook",
-      "texto": "Tu web lleva meses sin publicar nada. Y Google lo sabe.",
-      "nota": "Medio sonrisa en 'Y Google lo sabe'.",
-      "grafico": "Calendario con telarañas: 'Último artículo: hace 8 meses'. Zoom punch-in en 'Google lo sabe'."
+      "id": "T02",
+      "bloque": "hook_tofu",
+      "texto": "Tu web lleva meses sin publicar nada. Y Google lo nota.",
+      "nota": "Media sonrisa en la segunda frase.",
+      "grafico": "Calendario con telarañas: 'Último artículo: hace 8 meses'.",
+      "tipo": "dolor"
     },
     {
-      "id": "H03",
-      "bloque": "hook",
-      "texto": "Esto es lo que cuesta tener tres artículos nuevos al día en tu web: noventa y nueve euros al mes.",
-      "nota": "Señala hacia arriba (donde irá el texto). Remarca la cifra.",
-      "grafico": "Contador animado 0 → 99 € y debajo '3 artículos/día'."
+      "id": "T03",
+      "bloque": "hook_tofu",
+      "texto": "Tu web es un folleto bonito que no ve nadie.",
+      "nota": "Seco. Encoge los hombros al final.",
+      "grafico": "Contador de visitas a 0 + sonido de grillos.",
+      "tipo": "metáfora"
     },
     {
-      "id": "H04",
-      "bloque": "hook",
-      "texto": "Si le pagas a una agencia SEO por cuatro artículos al mes, mira esto antes de renovar.",
-      "nota": "Tono de aviso, inclínate un poco hacia cámara.",
-      "grafico": "Factura genérica 'Agencia SEO: 4 artículos' que se tacha y aparece '90 artículos/mes'."
+      "id": "T04",
+      "bloque": "hook_tofu",
+      "texto": "No somos una agencia de marketing. Y es lo mejor que te puedo decir.",
+      "nota": "Pausa larga entre las dos frases. Sonrisa.",
+      "grafico": "Logo genérico de 'agencia' tachado → logo AutoAd.",
+      "tipo": "polémica"
     },
     {
-      "id": "H05",
-      "bloque": "hook",
-      "texto": "Tu web es un folleto muy bonito que no ve nadie.",
-      "nota": "Frase seca. Puedes encoger hombros al final.",
-      "grafico": "Contador de visitas a 0 con sonido de grillos."
+      "id": "T05",
+      "bloque": "hook_tofu",
+      "texto": "Si estás harto de pagar a agencias y no ver nada, escucha esto.",
+      "nota": "Complicidad, inclínate hacia cámara.",
+      "grafico": "Facturas cayendo con sello 'Sin resultados'.",
+      "tipo": "frustración"
     },
     {
-      "id": "H06",
-      "bloque": "hook",
-      "texto": "Esto es lo que pasa cuando pones a una inteligencia artificial a trabajar en el SEO de tu empresa.",
-      "nota": "Curiosidad. Gira un poco el cuerpo como presentando algo.",
-      "grafico": "Split-screen: tú arriba, grabación de pantalla de AutoAd publicando abajo."
+      "id": "T06",
+      "bloque": "hook_tofu",
+      "texto": "A muchas agencias de marketing no les va a gustar este vídeo.",
+      "nota": "Medio en broma, mirada de reojo.",
+      "grafico": "Texto grande + emoji de silencio dibujado (no emoji del sistema).",
+      "tipo": "polémica"
     },
     {
-      "id": "H07",
-      "bloque": "hook",
-      "texto": "Busca ahora en Google lo que vendes más tu ciudad. Si no sales en la primera página, quédate.",
-      "nota": "Coge el móvil y finge que buscas. Mira a cámara en 'quédate'.",
-      "grafico": "Barra de búsqueda de Google escribiéndose: 'reformas en Madrid'."
-    },
-    {
-      "id": "H08",
-      "bloque": "hook",
-      "texto": "Mientras duermes, tu web podría estar publicando contenido para Google.",
-      "nota": "Voz tranquila, casi confidencial.",
-      "grafico": "Reloj 03:00 + notificaciones 'Artículo publicado' cayendo."
-    },
-    {
-      "id": "H09",
-      "bloque": "hook",
+      "id": "T07",
+      "bloque": "hook_tofu",
       "texto": "El SEO no es caro. Lo caro es que nadie te encuentre.",
-      "nota": "Dos frases separadas con pausa. La segunda más fuerte.",
-      "grafico": "Texto grande palabra a palabra. 'Lo caro' en amarillo."
+      "nota": "Dos golpes; la segunda más fuerte.",
+      "grafico": "Texto palabra a palabra, 'Lo caro' en rojo.",
+      "tipo": "mito"
     },
     {
-      "id": "H10",
-      "bloque": "hook",
-      "texto": "Tres artículos al día. Noventa al mes. Y tú no escribes ni una línea.",
-      "nota": "Cuenta con los dedos: 3... 90... y manos fuera.",
-      "grafico": "Números gigantes 3 → 90 con 'pop'. Icono de lápiz tachado."
+      "id": "T08",
+      "bloque": "hook_tofu",
+      "texto": "Tres artículos al día en tu web. Sin escribir ni una línea.",
+      "nota": "Cuenta 3 con los dedos y luego manos fuera.",
+      "grafico": "Número 3 gigante + lápiz tachado.",
+      "tipo": "número"
     },
     {
-      "id": "H11",
-      "bloque": "hook",
-      "texto": "Si tienes una empresa con página web, este vídeo es para ti. Si no tienes web, pasa de largo.",
-      "nota": "Señala a cámara en 'para ti'; gesto de 'sigue' en 'pasa de largo'.",
-      "grafico": "Check verde 'Tienes web' / cruz roja 'No tienes web'."
+      "id": "T09",
+      "bloque": "hook_tofu",
+      "texto": "Mientras duermes, tu web podría estar publicando para Google.",
+      "nota": "Voz tranquila, casi confidencial.",
+      "grafico": "Reloj 03:00 + notificaciones 'Artículo publicado'.",
+      "tipo": "imagina"
     },
     {
-      "id": "H12",
-      "bloque": "hook",
-      "texto": "La mayoría de webs de empresa tienen cinco páginas. Y con cinco páginas es muy difícil que Google te tome en serio.",
-      "nota": "Explicativo, ritmo rápido.",
-      "grafico": "5 tarjetas de página (Inicio, Servicios, Nosotros...) frente a un muro de 300 páginas del competidor."
+      "id": "T10",
+      "bloque": "hook_tofu",
+      "texto": "Tu competencia no es mejor que tú. Solo sale antes en Google.",
+      "nota": "Sonrisa en 'no es mejor que tú'.",
+      "grafico": "Podio: competidor arriba, tú con interrogación.",
+      "tipo": "comparación"
     },
     {
-      "id": "H13",
-      "bloque": "hook",
-      "texto": "Te voy a decir por qué tu competencia sale en Google y tú no. Y no es porque sea mejor que tú.",
-      "nota": "Engancha con la intriga, sonrisa en la segunda frase.",
-      "grafico": "Podio 1º competidor / tú fuera del podio con interrogación."
+      "id": "T11",
+      "bloque": "hook_tofu",
+      "texto": "Si tienes una empresa con página web, esto es para ti.",
+      "nota": "Señala a cámara en 'para ti'.",
+      "grafico": "Check verde 'Tienes web'.",
+      "tipo": "llamada a quién"
     },
     {
-      "id": "H14",
-      "bloque": "hook",
-      "texto": "Pagas anuncios para que te lleguen clientes, cuando hay clientes que te están buscando gratis en Google.",
-      "nota": "Ironía (es un anuncio). Puedes señalar la pantalla.",
-      "grafico": "Moneda cayendo en 'Anuncios' vs lupa de Google con 'gratis'."
-    },
-    {
-      "id": "H15",
-      "bloque": "hook",
-      "texto": "Veo el mismo error en casi todas las webs de empresa: se hacen, se pagan y se abandonan.",
-      "nota": "Ritmo de tres golpes: hacen / pagan / abandonan.",
-      "grafico": "Tres palabras apareciendo con golpe de sonido, la última en rojo."
-    },
-    {
-      "id": "H16",
-      "bloque": "hook",
-      "texto": "No contrates un redactor SEO hasta ver este vídeo.",
-      "nota": "Mano en señal de 'stop' al inicio.",
-      "grafico": "Icono de stop + texto 'ANTES DE CONTRATAR'."
-    },
-    {
-      "id": "H17",
-      "bloque": "hook",
-      "texto": "Cada día que tu web no publica nada, tu competencia te saca un poco más de ventaja en Google.",
-      "nota": "Tono de urgencia, sin dramatizar.",
-      "grafico": "Dos barras: competidor subiendo día a día, tú plano."
-    },
-    {
-      "id": "H18",
-      "bloque": "hook",
-      "texto": "Este artículo lo ha escrito y publicado una inteligencia artificial en la web de un cliente. Hoy. Sin que nadie lo toque.",
-      "nota": "SOLO si tenemos grabación real de un artículo publicado (con permiso del cliente).",
-      "grafico": "Grabación de pantalla real del artículo publicado + fecha de hoy resaltada."
-    },
-    {
-      "id": "H19",
-      "bloque": "hook",
-      "texto": "Si tu negocio vive del boca a boca, tienes un problema el día que el boca a boca se para.",
-      "nota": "Pausa en 'se para'.",
-      "grafico": "Bocadillos de conversación que se van apagando uno a uno."
-    },
-    {
-      "id": "H20",
-      "bloque": "hook",
+      "id": "T12",
+      "bloque": "hook_tofu",
       "texto": "Clínicas, despachos, reformas, inmobiliarias: dadme treinta segundos.",
       "nota": "Enumera rápido con los dedos.",
-      "grafico": "4 iconos de sector apareciendo en cascada + cronómetro 30 s."
+      "grafico": "4 iconos de sector en cascada + cronómetro 30 s.",
+      "tipo": "llamada a quién"
     },
     {
-      "id": "P01",
+      "id": "T13",
+      "bloque": "hook_tofu",
+      "texto": "Pagas anuncios para conseguir clientes. Y en Google te buscan gratis.",
+      "nota": "Ironía (esto es un anuncio). Señala la pantalla.",
+      "grafico": "Moneda en 'Anuncios' vs lupa de Google 'gratis'.",
+      "tipo": "ironía"
+    },
+    {
+      "id": "T14",
+      "bloque": "hook_tofu",
+      "texto": "Las webs de empresa se hacen, se pagan y se abandonan.",
+      "nota": "Tres golpes de ritmo.",
+      "grafico": "Tres palabras con golpe de sonido; la última en rojo.",
+      "tipo": "observación"
+    },
+    {
+      "id": "T15",
+      "bloque": "hook_tofu",
+      "texto": "Cada día que tu web no publica, tu competencia te adelanta.",
+      "nota": "Urgencia sin drama.",
+      "grafico": "Dos barras: competidor subiendo, tú plano.",
+      "tipo": "urgencia"
+    },
+    {
+      "id": "T16",
+      "bloque": "hook_tofu",
+      "texto": "Un artículo SEO por un euro con diez. Sí, has oído bien.",
+      "nota": "Pausa antes de 'Sí, has oído bien'.",
+      "grafico": "99 € ÷ 90 artículos = 1,10 €.",
+      "tipo": "número"
+    },
+    {
+      "id": "T17",
+      "bloque": "hook_tofu",
+      "tipo": "pregunta",
+      "texto": "¿Cuándo fue la última vez que publicaste algo en tu web?",
+      "nota": "Pregunta lenta, ceja levantada.",
+      "grafico": "Calendario pasando hojas hacia atrás."
+    },
+    {
+      "id": "T18",
+      "bloque": "hook_tofu",
+      "tipo": "reto",
+      "texto": "Haz esta prueba: busca en Google lo que vendes y tu ciudad. ¿Dónde sales?",
+      "nota": "Coge el móvil, reta con la mirada.",
+      "grafico": "Barra de búsqueda escribiéndose + 'página 2?'."
+    },
+    {
+      "id": "T19",
+      "bloque": "hook_tofu",
+      "tipo": "contraintuitivo",
+      "texto": "Deja de escribir tú el blog de tu empresa.",
+      "nota": "Firme, casi una orden. Sonrisa al final.",
+      "grafico": "Texto 'DEJA DE ESCRIBIR' + lápiz tachado."
+    },
+    {
+      "id": "T20",
+      "bloque": "hook_tofu",
+      "tipo": "mito",
+      "texto": "Dicen que el SEO es caro y lento. Lo de caro ya no es verdad.",
+      "nota": "Primera frase con tono de cliché, segunda con sonrisa.",
+      "grafico": "'Caro' tachado en rojo, 'lento' se queda."
+    },
+    {
+      "id": "T21",
+      "bloque": "hook_tofu",
+      "tipo": "humor",
+      "texto": "Cuando la agencia te manda el informe del mes y sigues sin salir en Google.",
+      "nota": "Actúa: lees un papel y pones cara de resignación.",
+      "grafico": "Rótulo 'POV' + PDF de informe."
+    },
+    {
+      "id": "T22",
+      "bloque": "hook_tofu",
+      "tipo": "filtro",
+      "texto": "No veas este vídeo si tu web ya te trae clientes cada semana.",
+      "nota": "Seco, como descartando.",
+      "grafico": "Texto 'NO VEAS ESTE VÍDEO SI…'."
+    },
+    {
+      "id": "T23",
+      "bloque": "hook_tofu",
+      "tipo": "curiosidad",
+      "texto": "Lo que hacen las webs que salen arriba en Google y casi nadie te cuenta.",
+      "nota": "Baja la voz, como un secreto.",
+      "grafico": "Candado abriéndose sobre resultados de Google."
+    },
+    {
+      "id": "T24",
+      "bloque": "hook_tofu",
+      "tipo": "historia",
+      "texto": "Pagas una web preciosa, la estrenas… y el teléfono no suena.",
+      "nota": "Narra: tres tiempos, silencio al final.",
+      "grafico": "Web estrenándose + teléfono en silencio."
+    },
+    {
+      "id": "M01",
+      "bloque": "hook_mofu",
+      "texto": "¿Viste nuestro vídeo y te preguntas cómo funciona? Te lo enseño.",
+      "nota": "Cercano, como retomando una conversación.",
+      "grafico": "Miniatura del vídeo anterior + flecha.",
+      "tipo": "continuación"
+    },
+    {
+      "id": "M02",
+      "bloque": "hook_mofu",
+      "texto": "¿En qué se diferencia esto de una agencia? Me lo preguntan siempre.",
+      "nota": "Pregunta en tono de cliente, respuesta tuya.",
+      "grafico": "Bocadillo con la pregunta.",
+      "tipo": "objeción"
+    },
+    {
+      "id": "M03",
+      "bloque": "hook_mofu",
+      "texto": "¿Google no penaliza los textos hechos con IA? Te respondo.",
+      "nota": "Pregunta seria.",
+      "grafico": "Logo genérico de buscador + interrogación.",
+      "tipo": "objeción"
+    },
+    {
+      "id": "M04",
+      "bloque": "hook_mofu",
+      "texto": "¿Y si la IA escribe cosas que no son de mi negocio? Buena pregunta.",
+      "nota": "Asiente en 'buena pregunta'.",
+      "grafico": "Bocadillo de duda.",
+      "tipo": "objeción"
+    },
+    {
+      "id": "M05",
+      "bloque": "hook_mofu",
+      "texto": "Así trabaja AutoAd por dentro. Paso a paso.",
+      "nota": "Gira hacia la pantalla.",
+      "grafico": "Transición a grabación de pantalla.",
+      "tipo": "demo"
+    },
+    {
+      "id": "M06",
+      "bloque": "hook_mofu",
+      "texto": "Agencia o AutoAd. Te lo comparo en treinta segundos.",
+      "nota": "Una mano para cada opción.",
+      "grafico": "Pantalla partida: Agencia | AutoAd.",
+      "tipo": "comparación"
+    },
+    {
+      "id": "M07",
+      "bloque": "hook_mofu",
+      "texto": "El secreto del SEO no es ningún truco. Es constancia.",
+      "nota": "Pausa antes de 'Es constancia'.",
+      "grafico": "Palabra 'CONSTANCIA' con calendario lleno.",
+      "tipo": "contraintuitivo"
+    },
+    {
+      "id": "M08",
+      "bloque": "hook_mofu",
+      "texto": "Suena demasiado barato para ser verdad. Te explico por qué no.",
+      "nota": "Reconoce la duda con una sonrisa.",
+      "grafico": "Etiqueta 99 € con lupa encima.",
+      "tipo": "objeción"
+    },
+    {
+      "id": "M09",
+      "bloque": "hook_mofu",
+      "texto": "¿Tengo que hacer algo yo? Nada. Te explico.",
+      "nota": "Pregunta y respuesta rápidas.",
+      "grafico": "Lista de tareas vacía.",
+      "tipo": "objeción"
+    },
+    {
+      "id": "M10",
+      "bloque": "hook_mofu",
+      "texto": "Tres preguntas que me hacen antes de contratar AutoAd.",
+      "nota": "Levanta tres dedos.",
+      "grafico": "1 · 2 · 3 apareciendo.",
+      "tipo": "lista"
+    },
+    {
+      "id": "M11",
+      "bloque": "hook_mofu",
+      "tipo": "polémica",
+      "texto": "Las agencias no son malas. Pero no pueden publicar en tu web todos los días.",
+      "nota": "Matiz honesto, sin atacar.",
+      "grafico": "Agencia: 4-8/mes vs AutoAd: cada día."
+    },
+    {
+      "id": "B01",
+      "bloque": "hook_bofu",
+      "texto": "Si ya te lo has pensado, te lo pongo fácil.",
+      "nota": "Tranquilo, sin presión.",
+      "grafico": "Texto 'Fácil' + flecha al botón.",
+      "tipo": "facilidad"
+    },
+    {
+      "id": "B02",
+      "bloque": "hook_bofu",
+      "texto": "Noventa y nueve euros al mes. Esto es todo lo que incluye.",
+      "nota": "Remarca la cifra.",
+      "grafico": "Tarjeta de plan que se despliega.",
+      "tipo": "oferta"
+    },
+    {
+      "id": "B03",
+      "bloque": "hook_bofu",
+      "texto": "Te enseño AutoAd funcionando con tu web. Quince minutos.",
+      "nota": "Señala abajo en 'quince minutos'.",
+      "grafico": "Cronómetro 15:00.",
+      "tipo": "demo"
+    },
+    {
+      "id": "B04",
+      "bloque": "hook_bofu",
+      "texto": "Te lo digo claro: esto es lo que cuesta y lo que no.",
+      "nota": "Directo, transparente.",
+      "grafico": "Ticket de precio limpio.",
+      "tipo": "transparencia"
+    },
+    {
+      "id": "B05",
+      "bloque": "hook_bofu",
+      "texto": "Cada semana que esperas son unos veinte artículos que tu web no publica.",
+      "nota": "Urgencia tranquila.",
+      "grafico": "Contador 21 artículos tachándose.",
+      "tipo": "urgencia"
+    },
+    {
+      "id": "B06",
+      "bloque": "hook_bofu",
+      "texto": "Si sigues pensándotelo, hagamos una cosa.",
+      "nota": "Complicidad.",
+      "grafico": "Texto 'Hagamos una cosa'.",
+      "tipo": "complicidad"
+    },
+    {
+      "id": "B07",
+      "bloque": "hook_bofu",
+      "texto": "Antes de hablar con una agencia, habla quince minutos conmigo.",
+      "nota": "Firme, amable.",
+      "grafico": "Calendario con hueco de 15 min.",
+      "tipo": "comparación"
+    },
+    {
+      "id": "B08",
+      "bloque": "hook_bofu",
+      "texto": "Este es el último vídeo que te enseño. Después decides tú.",
+      "nota": "Cierre sereno.",
+      "grafico": "Fundido a negro + texto.",
+      "tipo": "cierre"
+    },
+    {
+      "id": "B09",
+      "bloque": "hook_bofu",
+      "tipo": "objeción",
+      "texto": "¿Sigues dándole vueltas? Normal. Te quito las dudas en quince minutos.",
+      "nota": "Empático, tranquilo.",
+      "grafico": "Signo de interrogación que se convierte en check."
+    },
+    {
+      "id": "PRB01",
       "bloque": "problema",
       "texto": "El problema no es tu web. Es que está parada.",
-      "nota": "Puente natural después de cualquier hook.",
-      "grafico": "Texto 'PARADA' con icono de pausa."
+      "nota": "Puente tras cualquier hook.",
+      "grafico": "Icono de pausa + 'PARADA'."
     },
     {
-      "id": "P02",
+      "id": "PRB02",
       "bloque": "problema",
-      "texto": "Google premia a las webs que publican contenido útil, de forma constante, sobre lo que la gente busca.",
-      "nota": "Explicativo, cuenta con la mano: útil / constante / lo que buscan.",
-      "grafico": "3 checks: Útil ✓ Constante ✓ Lo que buscan ✓"
+      "texto": "Google premia a quien publica contenido útil. Y constante.",
+      "nota": "Cuenta con la mano.",
+      "grafico": "Checks: Útil ✓ Constante ✓."
     },
     {
-      "id": "P03",
+      "id": "PRB03",
       "bloque": "problema",
-      "texto": "Pero tú no tienes tiempo de escribir artículos. Tú estás llevando tu negocio.",
+      "texto": "Pero tú no tienes tiempo de escribir.",
       "nota": "Empático.",
-      "grafico": "Agenda llena de reuniones / clientes."
+      "grafico": "Agenda llena."
     },
     {
-      "id": "P04",
+      "id": "PRB04",
       "bloque": "problema",
-      "texto": "Y que alguien te los escriba bien cuesta mucho dinero cada mes.",
-      "nota": "Gesto de dinero con los dedos.",
+      "texto": "Estás llevando tu negocio.",
+      "nota": "Corta.",
+      "grafico": "Icono de tienda/oficina."
+    },
+    {
+      "id": "PRB05",
+      "bloque": "problema",
+      "texto": "Y que alguien escriba por ti cuesta mucho cada mes.",
+      "nota": "Gesto de dinero.",
       "grafico": "Ticket con importes subiendo."
     },
     {
-      "id": "P05",
-      "bloque": "problema",
-      "texto": "Así que la web se queda ahí. Bonita. Y quieta.",
-      "nota": "Pausas marcadas. Recurso de reserva para montajes largos.",
-      "grafico": "Web en pantalla con efecto polvo."
+      "id": "AGE01",
+      "bloque": "agencia",
+      "texto": "No somos una agencia de marketing.",
+      "nota": "Firme, mirando a cámara.",
+      "grafico": "'AGENCIA' tachado."
     },
     {
-      "id": "S01",
-      "bloque": "solucion",
-      "texto": "Por eso hemos creado AutoAd.",
-      "nota": "Cambio de energía: más arriba, sonrisa.",
-      "grafico": "Logo de AutoAd con whoosh."
+      "id": "AGE02",
+      "bloque": "agencia",
+      "texto": "Una agencia te cobra horas de personas.",
+      "nota": "Explicativo.",
+      "grafico": "Reloj + personas + euros."
     },
     {
-      "id": "S02",
-      "bloque": "solucion",
-      "texto": "AutoAd es un equipo de agentes de inteligencia artificial que trabaja el SEO de tu web todos los días.",
-      "nota": "Claro y pausado. Es la frase clave.",
-      "grafico": "3 avatares de agente: Investiga / Redacta / Publica."
+      "id": "AGE03",
+      "bloque": "agencia",
+      "texto": "AutoAd son agentes de IA trabajando todos los días.",
+      "nota": "Más energía.",
+      "grafico": "Agentes animados trabajando 24/7."
     },
     {
-      "id": "S03",
-      "bloque": "solucion",
-      "texto": "Primero investiga qué busca tu cliente en Google. Las palabras exactas.",
+      "id": "AGE04",
+      "bloque": "agencia",
+      "texto": "Muchas agencias publican cuatro u ocho artículos al mes.",
+      "nota": "Neutral, sin atacar.",
+      "grafico": "Barra corta: 4-8/mes."
+    },
+    {
+      "id": "AGE05",
+      "bloque": "agencia",
+      "texto": "Con AutoAd son tres al día desde el plan básico.",
+      "nota": "Remarca 'al día'.",
+      "grafico": "Barra larga: ~90/mes."
+    },
+    {
+      "id": "AGE06",
+      "bloque": "agencia",
+      "texto": "Sin reuniones eternas. Sin esperar a que te contesten.",
+      "nota": "Dos golpes.",
+      "grafico": "Iconos de reunión y reloj tachados."
+    },
+    {
+      "id": "AGE07",
+      "bloque": "agencia",
+      "texto": "Sin informes de fin de mes que nadie entiende.",
+      "nota": "Media sonrisa.",
+      "grafico": "PDF de informe arrugándose."
+    },
+    {
+      "id": "AGE08",
+      "bloque": "agencia",
+      "texto": "Ves cada artículo en tu web el mismo día que se publica.",
+      "nota": "Claro.",
+      "grafico": "Web con artículo nuevo + fecha de hoy."
+    },
+    {
+      "id": "AGE09",
+      "bloque": "agencia",
+      "texto": "No te prometemos salir primero en una semana. Nadie honesto puede.",
+      "nota": "Serio, honesto.",
+      "grafico": "Texto 'Nº1 en 7 días' tachado."
+    },
+    {
+      "id": "AGE10",
+      "bloque": "agencia",
+      "texto": "Te prometemos contenido publicado cada día. Que puedes contar.",
+      "nota": "Seguro.",
+      "grafico": "Contador de artículos subiendo."
+    },
+    {
+      "id": "AGE11",
+      "bloque": "agencia",
+      "texto": "No es una agencia. Es un sistema.",
+      "nota": "Cierre del bloque, pausa antes de 'Es un sistema'.",
+      "grafico": "Logo AutoAd."
+    },
+    {
+      "id": "MEC01",
+      "bloque": "mecanismo",
+      "texto": "Por eso existe AutoAd.",
+      "nota": "Cambio de energía, sonrisa.",
+      "grafico": "Logo AutoAd con whoosh."
+    },
+    {
+      "id": "MEC02",
+      "bloque": "mecanismo",
+      "texto": "Agentes de IA que trabajan el SEO de tu web.",
+      "nota": "Frase clave, clara.",
+      "grafico": "3 agentes: Investiga / Escribe / Publica."
+    },
+    {
+      "id": "MEC03",
+      "bloque": "mecanismo",
+      "texto": "Investigan qué busca tu cliente en Google.",
       "nota": "Dedo 1.",
-      "grafico": "Lista de keywords con volumen de búsqueda (captura real de AutoAd si existe)."
+      "grafico": "Lista de palabras clave."
     },
     {
-      "id": "S04",
-      "bloque": "solucion",
-      "texto": "Después redacta artículos optimizados para esas búsquedas, con el tono de tu marca.",
+      "id": "MEC04",
+      "bloque": "mecanismo",
+      "texto": "Escriben artículos para esas búsquedas.",
       "nota": "Dedo 2.",
-      "grafico": "Documento escribiéndose solo (typewriter)."
+      "grafico": "Documento escribiéndose solo."
     },
     {
-      "id": "S05",
-      "bloque": "solucion",
-      "texto": "Y los publica directamente en tu web. Todos los días.",
-      "nota": "Dedo 3. Remarca 'todos los días'.",
-      "grafico": "Notificación 'Publicado ✓' en la web, repetida L-M-X-J-V-S-D."
+      "id": "MEC05",
+      "bloque": "mecanismo",
+      "texto": "Y los publican en tu web. Cada día.",
+      "nota": "Dedo 3.",
+      "grafico": "'Publicado ✓' de lunes a domingo."
     },
     {
-      "id": "S06",
-      "bloque": "solucion",
-      "texto": "Tú no escribes nada. No subes nada. No tocas nada.",
-      "nota": "Tres golpes, manos fuera al final.",
-      "grafico": "Tres cruces apareciendo al ritmo de la frase."
+      "id": "MEC06",
+      "bloque": "mecanismo",
+      "texto": "Tú no escribes nada. No subes nada.",
+      "nota": "Manos fuera.",
+      "grafico": "Dos cruces al ritmo."
     },
     {
-      "id": "S07",
-      "bloque": "solucion",
-      "texto": "Funciona con WordPress y con las plataformas web más habituales.",
-      "nota": "[CONFIRMAR compatibilidad antes de grabar; si no es cierto, no la grabes].",
-      "grafico": "Logos de plataformas compatibles (solo las confirmadas)."
+      "id": "MEC07",
+      "bloque": "mecanismo",
+      "texto": "Cada artículo es una puerta más para que te encuentren.",
+      "nota": "Más lento.",
+      "grafico": "Puertas multiplicándose."
     },
     {
-      "id": "S08",
-      "bloque": "solucion",
-      "texto": "Y cada artículo es una puerta más por la que un cliente puede llegar a ti desde Google.",
-      "nota": "Frase emocional, más lenta.",
-      "grafico": "Puertas multiplicándose que llevan a tu web."
-    },
-    {
-      "id": "O01",
+      "id": "OFE01",
       "bloque": "oferta",
-      "texto": "El plan básico son tres artículos al día. Unos noventa al mes.",
+      "texto": "El plan básico: tres artículos al día.",
       "nota": "Directo.",
-      "grafico": "Tarjeta de plan: 3/día · ~90/mes."
+      "grafico": "Tarjeta 3/día."
     },
     {
-      "id": "O02",
+      "id": "OFE02",
+      "bloque": "oferta",
+      "texto": "Unos noventa al mes.",
+      "nota": "Corta.",
+      "grafico": "~90/mes."
+    },
+    {
+      "id": "OFE03",
       "bloque": "oferta",
       "texto": "Por noventa y nueve euros al mes.",
-      "nota": "Corta y con pausa antes.",
-      "grafico": "99 €/mes + IVA en grande."
+      "nota": "Pausa antes.",
+      "grafico": "99 €/mes + IVA."
     },
     {
-      "id": "O03",
+      "id": "OFE04",
       "bloque": "oferta",
-      "texto": "Para que te hagas una idea: hay redactores que cobran eso por un solo artículo.",
-      "nota": "Tono de complicidad.",
-      "grafico": "Comparativa: 1 artículo ≈ 99 € vs 90 artículos = 99 €."
+      "texto": "Hay redactores que cobran eso por un solo artículo.",
+      "nota": "Complicidad.",
+      "grafico": "1 artículo ≈ 99 € vs 90 = 99 €."
     },
     {
-      "id": "O04",
+      "id": "OFE05",
       "bloque": "oferta",
-      "texto": "Hay una puesta en marcha única de ciento noventa y nueve euros, donde lo conectamos y configuramos todo con tu web.",
-      "nota": "Transparente. Esto filtra a quien no tiene presupuesto.",
-      "grafico": "Puesta en marcha 199 € (pago único) + IVA."
+      "texto": "La puesta en marcha son ciento noventa y nueve euros. Una sola vez.",
+      "nota": "Transparente (filtra presupuesto).",
+      "grafico": "199 € pago único + IVA."
     },
     {
-      "id": "O05",
+      "id": "OFE06",
       "bloque": "oferta",
-      "texto": "Y si necesitas más volumen, hay planes de diez y de cien artículos al día.",
-      "nota": "Rápido, informativo.",
-      "grafico": "Tabla 3 planes: 99 € · 199 € · 499 €."
+      "texto": "Ahí lo conectamos y lo configuramos con tu web.",
+      "nota": "Explicativo.",
+      "grafico": "Enchufe conectando web ↔ AutoAd."
     },
     {
-      "id": "O06",
+      "id": "OFE07",
+      "bloque": "oferta",
+      "texto": "¿Necesitas más? Hay planes de diez y de cien artículos al día.",
+      "nota": "Rápido.",
+      "grafico": "Tabla 99 € · 199 € · 499 €."
+    },
+    {
+      "id": "OFE08",
       "bloque": "oferta",
       "texto": "Y sin permanencia.",
-      "nota": "[CONFIRMAR antes de grabar; si hay permanencia, no la grabes].",
+      "nota": "[CONFIRMAR antes de grabar].",
       "grafico": "Sello 'Sin permanencia'."
     },
     {
-      "id": "R01",
+      "id": "OBJ01",
+      "bloque": "objeciones",
+      "texto": "¿Google penaliza lo escrito con IA?",
+      "nota": "Tono de pregunta del cliente.",
+      "grafico": "Bocadillo."
+    },
+    {
+      "id": "OBJ02",
+      "bloque": "objeciones",
+      "texto": "Google penaliza el contenido que no sirve. No cómo se ha escrito.",
+      "nota": "Seguro, didáctico.",
+      "grafico": "Check 'útil' / cruz 'relleno'."
+    },
+    {
+      "id": "OBJ03",
+      "bloque": "objeciones",
+      "texto": "Por eso cada artículo responde a algo que tu cliente busca de verdad.",
+      "nota": "Cierra la objeción.",
+      "grafico": "Búsqueda real → artículo."
+    },
+    {
+      "id": "OBJ04",
+      "bloque": "objeciones",
+      "texto": "¿Y si escribe cosas que no son de mi negocio?",
+      "nota": "Pregunta del cliente.",
+      "grafico": "Bocadillo."
+    },
+    {
+      "id": "OBJ05",
+      "bloque": "objeciones",
+      "texto": "En la puesta en marcha lo configuramos con tu negocio y tus servicios.",
+      "nota": "[CONFIRMAR qué se configura].",
+      "grafico": "Ficha de negocio rellenándose."
+    },
+    {
+      "id": "OBJ06",
+      "bloque": "objeciones",
+      "texto": "¿Tengo que hacer algo yo? No. Funciona solo.",
+      "nota": "Pregunta y respuesta.",
+      "grafico": "Lista de tareas vacía ✓."
+    },
+    {
+      "id": "OBJ07",
+      "bloque": "objeciones",
+      "texto": "Funciona con WordPress y con las webs más habituales.",
+      "nota": "[CONFIRMAR compatibilidad].",
+      "grafico": "Logos solo de plataformas confirmadas."
+    },
+    {
+      "id": "PRU01",
       "bloque": "prueba",
-      "texto": "Te enseño cómo se ve por dentro.",
-      "nota": "Gira hacia un lado como si mirases la pantalla.",
-      "grafico": "Transición a grabación de pantalla real del panel de AutoAd."
+      "texto": "Mira cómo se ve por dentro.",
+      "nota": "Gira hacia la pantalla.",
+      "grafico": "Grabación de pantalla real de AutoAd."
     },
     {
-      "id": "R02",
+      "id": "PRU02",
       "bloque": "prueba",
-      "texto": "Esta es la web de un cliente. Mira cómo ha crecido su tráfico desde que lo activamos.",
-      "nota": "[SOLO con datos reales de Search Console y permiso del cliente].",
-      "grafico": "Gráfica real de Search Console con flecha y % de crecimiento."
+      "texto": "Esta es la web de un cliente. Mira su tráfico.",
+      "nota": "[SOLO con datos reales y permiso].",
+      "grafico": "Gráfica real de Search Console."
     },
     {
-      "id": "C01",
+      "id": "CTT01",
       "bloque": "cta",
-      "texto": "Si quieres ver cómo quedaría en tu web, rellena el formulario y te enseño una demo de quince minutos.",
-      "nota": "CTA principal. Sonríe y señala abajo.",
-      "grafico": "Flecha hacia el botón + 'Demo 15 min'."
+      "texto": "Pulsa el botón y te enseño una demo de quince minutos.",
+      "nota": "CTA frío, señala abajo.",
+      "grafico": "Flecha al botón + 'Demo 15 min'."
     },
     {
-      "id": "C02",
+      "id": "CTT02",
       "bloque": "cta",
-      "texto": "Pulsa el botón, responde tres preguntas y te llamo yo personalmente.",
-      "nota": "Cercano. Mano al pecho en 'yo'.",
-      "grafico": "Botón 'Más información' pulsándose."
+      "texto": "Déjame tu web y te digo qué busca tu cliente en Google.",
+      "nota": "Gancho de valor.",
+      "grafico": "Lupa sobre una URL."
     },
     {
-      "id": "C03",
+      "id": "CTM01",
       "bloque": "cta",
-      "texto": "Y si no encaja con tu negocio, te lo digo en la llamada. Sin rollos.",
-      "nota": "Cierre honesto, baja la presión.",
-      "grafico": "Texto 'Sin compromiso'."
+      "texto": "Si te encaja, pide la demo. Te lo enseño con tu web.",
+      "nota": "Consideración.",
+      "grafico": "Botón 'Pedir demo'."
     },
     {
-      "id": "C04",
+      "id": "CTM02",
       "bloque": "cta",
-      "texto": "Déjame tu web en el formulario y te digo qué está buscando tu cliente en Google.",
-      "nota": "CTA alternativo con gancho de valor.",
-      "grafico": "Lupa sobre la URL de una web."
+      "texto": "Y si no encaja con tu negocio, te lo digo. Sin rollos.",
+      "nota": "Baja la presión.",
+      "grafico": "'Sin compromiso'."
+    },
+    {
+      "id": "CTB01",
+      "bloque": "cta",
+      "texto": "Rellena el formulario. Te llamo yo hoy.",
+      "nota": "Decisión, mano al pecho en 'yo'.",
+      "grafico": "Formulario + teléfono sonando."
+    },
+    {
+      "id": "CTB02",
+      "bloque": "cta",
+      "texto": "En quince minutos sabes si te sirve o no.",
+      "nota": "Tranquilo.",
+      "grafico": "Cronómetro 15:00."
+    },
+    {
+      "id": "CTB03",
+      "bloque": "cta",
+      "texto": "Y si no te sirve, te lo digo yo el primero.",
+      "nota": "Honesto.",
+      "grafico": "'Sin rollos'."
     }
   ],
   "cuerpos": {
-    "A": {
-      "nombre": "Dolor / visibilidad",
+    "TA": {
+      "etapa": "tofu",
+      "nombre": "Dolor",
       "lineas": [
-        "P01",
-        "P03",
-        "S01",
-        "S02",
-        "S05",
-        "S06",
-        "O01",
-        "O02",
-        "O04",
-        "C01"
+        "PRB01",
+        "PRB02",
+        "PRB03",
+        "MEC01",
+        "MEC02",
+        "MEC05",
+        "MEC06",
+        "OFE01",
+        "OFE03",
+        "CTT01"
       ]
     },
-    "B": {
-      "nombre": "Precio / comparación",
+    "TB": {
+      "etapa": "tofu",
+      "nombre": "No somos una agencia",
       "lineas": [
-        "P04",
-        "S01",
-        "S02",
-        "O01",
-        "O02",
-        "O03",
-        "O04",
-        "C02"
+        "AGE01",
+        "AGE02",
+        "AGE03",
+        "AGE04",
+        "AGE05",
+        "AGE09",
+        "AGE10",
+        "OFE03",
+        "CTT01"
       ]
     },
-    "C": {
-      "nombre": "Cómo funciona (demo)",
+    "TC": {
+      "etapa": "tofu",
+      "nombre": "Precio",
       "lineas": [
-        "S01",
-        "S02",
-        "R01",
-        "S03",
-        "S04",
-        "S05",
-        "O01",
-        "O02",
-        "C04"
+        "OFE01",
+        "OFE02",
+        "OFE03",
+        "OFE04",
+        "MEC02",
+        "MEC06",
+        "OFE05",
+        "CTT02"
+      ]
+    },
+    "MA": {
+      "etapa": "mofu",
+      "nombre": "Cómo funciona",
+      "lineas": [
+        "MEC02",
+        "MEC03",
+        "MEC04",
+        "MEC05",
+        "PRU01",
+        "MEC07",
+        "AGE08",
+        "CTM01",
+        "CTM02"
+      ]
+    },
+    "MB": {
+      "etapa": "mofu",
+      "nombre": "Agencia vs AutoAd",
+      "lineas": [
+        "AGE02",
+        "AGE03",
+        "AGE04",
+        "AGE05",
+        "AGE06",
+        "AGE07",
+        "AGE08",
+        "AGE11",
+        "CTM01"
+      ]
+    },
+    "MC": {
+      "etapa": "mofu",
+      "nombre": "Objeciones",
+      "lineas": [
+        "OBJ01",
+        "OBJ02",
+        "OBJ03",
+        "OBJ04",
+        "OBJ05",
+        "OBJ06",
+        "CTM02"
+      ]
+    },
+    "BA": {
+      "etapa": "bofu",
+      "nombre": "Oferta clara",
+      "lineas": [
+        "OFE01",
+        "OFE02",
+        "OFE03",
+        "OFE05",
+        "OFE06",
+        "OFE07",
+        "CTB01",
+        "CTB03"
+      ]
+    },
+    "BB": {
+      "etapa": "bofu",
+      "nombre": "Última llamada",
+      "lineas": [
+        "MEC06",
+        "OFE03",
+        "CTB02",
+        "CTB01"
       ]
     }
   },
   "creativos": [
     {
       "id": "AD01",
-      "hook": "H01",
-      "cuerpo": "A",
-      "conjunto": "1-Dolor",
+      "hook": "T01",
+      "visual": "V03",
+      "cuerpo": "TA",
+      "etapa": "tofu",
+      "conjunto": "TOFU 1 · Dolor",
       "fase": "lanzamiento"
     },
     {
       "id": "AD02",
-      "hook": "H02",
-      "cuerpo": "A",
-      "conjunto": "1-Dolor",
+      "hook": "T17",
+      "visual": "V13",
+      "cuerpo": "TA",
+      "etapa": "tofu",
+      "conjunto": "TOFU 1 · Dolor",
       "fase": "lanzamiento"
     },
     {
       "id": "AD03",
-      "hook": "H05",
-      "cuerpo": "A",
-      "conjunto": "1-Dolor",
+      "hook": "T03",
+      "visual": "V01",
+      "cuerpo": "TA",
+      "etapa": "tofu",
+      "conjunto": "TOFU 1 · Dolor",
       "fase": "lanzamiento"
     },
     {
       "id": "AD04",
-      "hook": "H13",
-      "cuerpo": "A",
-      "conjunto": "1-Dolor",
+      "hook": "T24",
+      "visual": "V02",
+      "cuerpo": "TA",
+      "etapa": "tofu",
+      "conjunto": "TOFU 1 · Dolor",
       "fase": "lanzamiento"
     },
     {
       "id": "AD05",
-      "hook": "H17",
-      "cuerpo": "A",
-      "conjunto": "1-Dolor",
+      "hook": "T23",
+      "visual": "V15",
+      "cuerpo": "TA",
+      "etapa": "tofu",
+      "conjunto": "TOFU 1 · Dolor",
       "fase": "lanzamiento"
     },
     {
       "id": "AD06",
-      "hook": "H03",
-      "cuerpo": "B",
-      "conjunto": "2-Precio",
-      "fase": "lanzamiento"
+      "hook": "T04",
+      "visual": "V10",
+      "cuerpo": "TB",
+      "etapa": "tofu",
+      "conjunto": "TOFU 2 · No somos agencia",
+      "fase": "lanzamiento",
+      "omitir": [
+        "AGE01"
+      ]
     },
     {
       "id": "AD07",
-      "hook": "H04",
-      "cuerpo": "B",
-      "conjunto": "2-Precio",
+      "hook": "T21",
+      "visual": "V12",
+      "cuerpo": "TB",
+      "etapa": "tofu",
+      "conjunto": "TOFU 2 · No somos agencia",
       "fase": "lanzamiento"
     },
     {
       "id": "AD08",
-      "hook": "H09",
-      "cuerpo": "B",
-      "conjunto": "2-Precio",
+      "hook": "T06",
+      "visual": "V08",
+      "cuerpo": "TB",
+      "etapa": "tofu",
+      "conjunto": "TOFU 2 · No somos agencia",
       "fase": "lanzamiento"
     },
     {
       "id": "AD09",
-      "hook": "H10",
-      "cuerpo": "B",
-      "conjunto": "2-Precio",
+      "hook": "T05",
+      "visual": "V05",
+      "cuerpo": "TB",
+      "etapa": "tofu",
+      "conjunto": "TOFU 2 · No somos agencia",
       "fase": "lanzamiento"
     },
     {
       "id": "AD10",
-      "hook": "H16",
-      "cuerpo": "B",
-      "conjunto": "2-Precio",
+      "hook": "T22",
+      "visual": "V11",
+      "cuerpo": "TB",
+      "etapa": "tofu",
+      "conjunto": "TOFU 2 · No somos agencia",
       "fase": "lanzamiento"
     },
     {
       "id": "AD11",
-      "hook": "H06",
-      "cuerpo": "C",
-      "conjunto": "3-IA/Callout",
+      "hook": "T16",
+      "visual": "V07",
+      "cuerpo": "TC",
+      "etapa": "tofu",
+      "conjunto": "TOFU 3 · Precio",
       "fase": "lanzamiento"
     },
     {
       "id": "AD12",
-      "hook": "H08",
-      "cuerpo": "C",
-      "conjunto": "3-IA/Callout",
+      "hook": "T08",
+      "visual": "V09",
+      "cuerpo": "TC",
+      "etapa": "tofu",
+      "conjunto": "TOFU 3 · Precio",
       "fase": "lanzamiento"
     },
     {
       "id": "AD13",
-      "hook": "H11",
-      "cuerpo": "A",
-      "conjunto": "3-IA/Callout",
+      "hook": "T20",
+      "visual": "V11",
+      "cuerpo": "TC",
+      "etapa": "tofu",
+      "conjunto": "TOFU 3 · Precio",
       "fase": "lanzamiento"
     },
     {
       "id": "AD14",
-      "hook": "H14",
-      "cuerpo": "A",
-      "conjunto": "3-IA/Callout",
+      "hook": "T09",
+      "visual": "V06",
+      "cuerpo": "TC",
+      "etapa": "tofu",
+      "conjunto": "TOFU 3 · Precio",
       "fase": "lanzamiento"
     },
     {
       "id": "AD15",
-      "hook": "H20",
-      "cuerpo": "A",
-      "conjunto": "3-IA/Callout",
+      "hook": "T19",
+      "visual": "V14",
+      "cuerpo": "TC",
+      "etapa": "tofu",
+      "conjunto": "TOFU 3 · Precio",
       "fase": "lanzamiento"
     },
     {
       "id": "AD16",
-      "hook": "H07",
-      "cuerpo": "A",
-      "conjunto": "reserva",
-      "fase": "reserva"
+      "hook": "M01",
+      "visual": "V10",
+      "cuerpo": "MA",
+      "etapa": "mofu",
+      "conjunto": "Retargeting · MOFU",
+      "fase": "lanzamiento"
     },
     {
       "id": "AD17",
-      "hook": "H12",
-      "cuerpo": "A",
-      "conjunto": "reserva",
-      "fase": "reserva"
+      "hook": "M05",
+      "visual": "V04",
+      "cuerpo": "MA",
+      "etapa": "mofu",
+      "conjunto": "Retargeting · MOFU",
+      "fase": "lanzamiento"
     },
     {
       "id": "AD18",
-      "hook": "H15",
-      "cuerpo": "A",
-      "conjunto": "reserva",
-      "fase": "reserva"
+      "hook": "M06",
+      "visual": "V12",
+      "cuerpo": "MB",
+      "etapa": "mofu",
+      "conjunto": "Retargeting · MOFU",
+      "fase": "lanzamiento"
     },
     {
       "id": "AD19",
-      "hook": "H18",
-      "cuerpo": "C",
-      "conjunto": "reserva",
-      "fase": "reserva"
+      "hook": "M11",
+      "visual": "V08",
+      "cuerpo": "MB",
+      "etapa": "mofu",
+      "conjunto": "Retargeting · MOFU",
+      "fase": "lanzamiento"
     },
     {
       "id": "AD20",
-      "hook": "H19",
-      "cuerpo": "A",
-      "conjunto": "reserva",
-      "fase": "reserva"
+      "hook": "M10",
+      "visual": "V09",
+      "cuerpo": "MC",
+      "etapa": "mofu",
+      "conjunto": "Retargeting · MOFU",
+      "fase": "lanzamiento"
+    },
+    {
+      "id": "AD21",
+      "hook": "M03",
+      "visual": "V11",
+      "cuerpo": "MC",
+      "etapa": "mofu",
+      "conjunto": "Retargeting · MOFU",
+      "fase": "lanzamiento"
+    },
+    {
+      "id": "AD22",
+      "hook": "B02",
+      "visual": "V09",
+      "cuerpo": "BA",
+      "etapa": "bofu",
+      "conjunto": "Retargeting · BOFU",
+      "fase": "lanzamiento"
+    },
+    {
+      "id": "AD23",
+      "hook": "B01",
+      "visual": "V02",
+      "cuerpo": "BA",
+      "etapa": "bofu",
+      "conjunto": "Retargeting · BOFU",
+      "fase": "lanzamiento"
+    },
+    {
+      "id": "AD24",
+      "hook": "B03",
+      "visual": "V03",
+      "cuerpo": "BB",
+      "etapa": "bofu",
+      "conjunto": "Retargeting · BOFU",
+      "fase": "lanzamiento"
+    },
+    {
+      "id": "AD25",
+      "hook": "B07",
+      "visual": "V05",
+      "cuerpo": "BB",
+      "etapa": "bofu",
+      "conjunto": "Retargeting · BOFU",
+      "fase": "lanzamiento"
+    }
+  ],
+  "etapas": {
+    "tofu": "Frío: no nos conoce",
+    "mofu": "Consideración: ya nos ha visto",
+    "bofu": "Decisión: casi listo para pedir demo"
+  },
+  "hooks_reserva": {
+    "tofu": [
+      "T02",
+      "T07",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15",
+      "T18"
+    ],
+    "mofu": [
+      "M02",
+      "M04",
+      "M07",
+      "M08",
+      "M09"
+    ],
+    "bofu": [
+      "B04",
+      "B05",
+      "B06",
+      "B08",
+      "B09"
+    ]
+  },
+  "hooks_visuales": [
+    {
+      "id": "V01",
+      "accion": "Coges una hoja impresa con una web, la arrugas y la tiras a una papelera.",
+      "atrezzo": "Hoja impresa, papelera",
+      "edicion": "Cámara lenta en el lanzamiento + sonido de papel."
+    },
+    {
+      "id": "V02",
+      "accion": "Entras en plano desde un lado, rápido, y te plantas frente a cámara.",
+      "atrezzo": "—",
+      "edicion": "Whoosh + empieza a hablar al pararte."
+    },
+    {
+      "id": "V03",
+      "accion": "Acercas el móvil a la cámara, como enseñando una búsqueda.",
+      "atrezzo": "Móvil",
+      "edicion": "Sustituyo la pantalla por un Google simulado."
+    },
+    {
+      "id": "V04",
+      "accion": "Plano desde arriba del portátil: levantas las manos del teclado y te echas atrás.",
+      "atrezzo": "Portátil",
+      "edicion": "El artículo se publica solo en la pantalla."
+    },
+    {
+      "id": "V05",
+      "accion": "Rompes por la mitad un papel que pone 'FACTURA AGENCIA'.",
+      "atrezzo": "Folio impreso genérico",
+      "edicion": "Sonido de papel + texto del hook."
+    },
+    {
+      "id": "V06",
+      "accion": "Ojos cerrados, echado hacia atrás, y abres los ojos de golpe mirando a cámara.",
+      "atrezzo": "Silla o sofá",
+      "edicion": "Reloj 03:00 + notificaciones 'Publicado'."
+    },
+    {
+      "id": "V07",
+      "accion": "Dejas una moneda de 1 € encima de la mesa delante de cámara.",
+      "atrezzo": "Moneda de 1 €",
+      "edicion": "Zoom a la moneda + '1,10 € por artículo'."
+    },
+    {
+      "id": "V08",
+      "accion": "Señalas hacia arriba con las dos manos durante 2 s sin hablar.",
+      "atrezzo": "—",
+      "edicion": "El hook aparece en texto gigante encima."
+    },
+    {
+      "id": "V09",
+      "accion": "Pegas un pósit en la cámara con un número escrito (90, 99 o 3) y lo quitas.",
+      "atrezzo": "Pósits y rotulador gordo",
+      "edicion": "El número del pósit pasa a texto animado."
+    },
+    {
+      "id": "V10",
+      "accion": "Tapas la cámara con la mano y la destapas.",
+      "atrezzo": "—",
+      "edicion": "Transición de negro a ti + golpe de sonido."
+    },
+    {
+      "id": "V11",
+      "accion": "Miras a cámara 1 s en silencio con cara seria.",
+      "atrezzo": "—",
+      "edicion": "Zoom brusco + imagen congelada + golpe de bajo."
+    },
+    {
+      "id": "V12",
+      "accion": "Sketch de 2 personajes: con americana haces de 'agencia' y sin ella haces de ti.",
+      "atrezzo": "Americana o corbata",
+      "edicion": "Pantalla partida + rótulos 'Agencia' / 'Tú'."
+    },
+    {
+      "id": "V13",
+      "accion": "Pasas rápido las hojas de un calendario de papel o de una libreta.",
+      "atrezzo": "Calendario o libreta",
+      "edicion": "Rótulo 'hace 8 meses…'."
+    },
+    {
+      "id": "V14",
+      "accion": "Sueltas un bolígrafo sobre la mesa y te cruzas de brazos.",
+      "atrezzo": "Bolígrafo",
+      "edicion": "Sonido del boli + 'Ni una línea'."
+    },
+    {
+      "id": "V15",
+      "accion": "Solo edición: pantalla en negro con 3 sonidos de notificación.",
+      "atrezzo": "—",
+      "edicion": "Tres 'Artículo publicado' apareciendo, luego entras tú."
     }
   ]
 }

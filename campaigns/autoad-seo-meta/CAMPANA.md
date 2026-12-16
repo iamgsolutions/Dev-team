@@ -1,57 +1,62 @@
 # Campaña Meta Ads · AutoAd SEO · 300 €
 
-## 1. Números que tenemos que batir
+## 1. Qué buscamos con estos 300 €
 
-| Concepto | Importe (sin IVA) |
+Estos 300 € no son para ganar dinero todavía: son para **medir el CAC real** y saber cuánto podemos meter cada día. El plan de inversión completo está en `FINANZAS.md`.
+
+| Dato | Valor (sin IVA) |
 |---|---|
-| Inversión total en Meta | 300 € |
-| Lo que deja 1 cliente el primer mes (puesta en marcha 199 € + plan 99 €) | 298 € |
-| Lo que deja 1 cliente en 6 meses (199 € + 6 × 99 €) | 793 € |
+| CAC objetivo / techo | 300 € / 400 € |
+| Caja que deja un cliente al firmar (199 € + 99 € − servicio) | ~288 € |
+| Con un CAC de hasta ~288 € | cada cliente paga su anuncio el día que firma |
 
-- **1 cliente ≈ campaña pagada** (punto de equilibrio).
-- **5 clientes → CAC de 60 €**, y unos 3.965 € a 6 meses.
+### Embudo estimado de la validación (estimaciones, las ajustamos con los primeros 3-4 días)
 
-### Embudo estimado (son estimaciones, no datos: los ajustamos con los primeros 3-4 días reales)
-
-| Paso | Escenario realista | Escenario objetivo (5 clientes) |
+| Paso | Escenario realista | Escenario bueno |
 |---|---|---|
 | Coste por lead (CPL) | 10 € | 6 € |
 | Leads con 300 € | 30 | 50 |
 | Leads cualificados (tienen web y presupuesto) | 50 % → 15 | 50 % → 25 |
 | Demo agendada | 50 % → 7-8 | 50 % → 12 |
 | Asisten a la demo | 70 % → 5 | 70 % → 8-9 |
-| Cierre | 30-40 % → **2** | 55-60 % → **5** |
+| Cierre | 30-40 % → **2** (CAC 150 €) | 55-60 % → **5** (CAC 60 €) |
 
-Te lo digo claro: con 300 € lo realista son **1-3 clientes**. Llegar a 5 depende de dos cosas que se deciden fuera del anuncio: **llamar al lead en menos de 5 minutos** y **una demo que cierre**. El anuncio pone la gente en la mesa, la venta la cerramos nosotros.
+Con 1 cliente (CAC 300 €) ya estamos en objetivo. Lo que decide entre 1 y 5 se juega fuera del anuncio: **llamar al lead en menos de 5 minutos** y **una demo que cierre**.
 
-## 2. Estructura
+## 2. Estructura de la validación (14 días)
 
-**Objetivo:** Clientes potenciales → **Formulario instantáneo (tipo «Mayor intención»)**.
-Elijo formulario y no landing porque con 300 € necesitamos volumen de datos rápido. La calidad la filtramos con las preguntas y enseñando el precio dentro del formulario.
+**Objetivo:** Clientes potenciales → **Formulario instantáneo (tipo «Mayor intención»)**. Con 300 € necesitamos volumen de datos rápido; la calidad la filtran las preguntas y el precio dentro del formulario.
 
 **Ubicación:** España. **Edad:** 27-60. **Público:** Advantage+ con sugerencias (propietarios de pequeñas empresas, emprendimiento, marketing digital, WordPress). **Ubicaciones:** Advantage+ (manda Reels y Stories en IG/FB).
 
-### Frío (TOFU) · test de hooks (días 1-7) · 126 €
+### Frío (TOFU) · test de hooks (días 1-7) · 140 €
 
-Campaña con presupuesto por conjunto (ABO), así cada ángulo recibe dinero aunque Meta prefiera otro.
+Presupuesto por conjunto (ABO), así cada ángulo recibe dinero aunque Meta prefiera otro.
 
 | Conjunto | Ángulo | Creativos | Presupuesto |
 |---|---|---|---|
-| TOFU 1 | Dolor / visibilidad | AD01-AD05 | 6 €/día |
-| TOFU 2 | No somos una agencia | AD06-AD10 | 6 €/día |
-| TOFU 3 | Precio | AD11-AD15 | 6 €/día |
+| TOFU 1 | Dolor / web parada | AD01-AD05 | 5 €/día |
+| TOFU 2 | No somos una agencia | AD06-AD09 | 5 €/día |
+| TOFU 3 | Precio | AD10-AD13 | 5 €/día |
+| TOFU 4 | Sectores (clínicas, despachos, reformas, inmobiliarias, tiendas online) | AD14-AD18 | 5 €/día |
 
-### Frío (TOFU) · escalar (días 8-14) · 119 €
+El conjunto de sectores sirve además para saber **qué sector responde mejor**, y a ese sector le grabamos más en la sesión 2.
 
-Los 3-5 mejores por coste por lead cualificado, en un conjunto nuevo a **17 €/día**. Los hooks que fallen se sustituyen por otros de la misma etapa (ver reserva en `CREATIVOS.md`): las frases ya están grabadas.
+### Frío (TOFU) · escalar ganadores (días 8-14) · 119 €
 
-### Retargeting (MOFU + BOFU) · días 5-14 · 50 €
+Los 3-5 mejores por coste por lead cualificado, en un conjunto nuevo a **17 €/día**. Los hooks que fallen se sustituyen por otros de reserva de la misma etapa (`CREATIVOS.md`), sin volver a grabar.
 
-**5 €/día** a quien vio el 50 % de cualquier vídeo o interactuó con la página o Instagram en 30 días (excluyendo a quien ya envió el formulario).
-- **Consideración (MOFU), AD16-AD21:** cómo funciona, agencia vs AutoAd y objeciones.
-- **Decisión (BOFU), AD22-AD25:** oferta clara y última llamada.
+### Retargeting (MOFU + BOFU) · días 5-14 · 40 €
+
+**4 €/día** a quien vio el 50 % de cualquier vídeo o interactuó con la página o Instagram en 30 días (excluyendo a quien ya envió el formulario).
+- **Consideración (MOFU), AD19-AD25:** cómo funciona, agencia vs AutoAd, objeciones y expectativas honestas.
+- **Decisión (BOFU), AD26-AD29:** oferta clara, última llamada y qué pasa en la demo.
 
 Empieza el día 5 porque antes el público es demasiado pequeño.
+
+### Después de la validación
+
+Se pasa a la regla de reinversión de `FINANZAS.md`: **15 €/día + 10 €/día por cada cliente nuevo de los últimos 30 días + 1 €/día por cada cliente activo**, con el CAC real siempre por debajo de 400 €.
 
 ## 3. Reglas para apagar o subir (las aplico yo cada día)
 
@@ -103,7 +108,12 @@ No somos una agencia de marketing.
 No te cobramos horas de personas ni te mandamos informes que nadie entiende: AutoAd son agentes de IA que publican artículos SEO en tu web cada día, y los ves el mismo día.
 👉 Desde 99 €/mes (3 artículos al día). Demo de 15 minutos con tu web.
 
-**Texto principal 4 · Corto**
+**Texto principal 4 · Sectores** (se cambia el sector y las búsquedas en cada anuncio)
+Si tienes una clínica, tus pacientes ya te buscan en Google: «cuánto cuesta un implante», «duele una endodoncia»…
+Cada una de esas búsquedas puede ser un artículo en tu web. AutoAd los investiga, los escribe y los publica por ti, cada día.
+👉 Desde 99 €/mes. Demo de 15 minutos con tu web.
+
+**Texto principal 5 · Corto**
 3 artículos SEO al día en tu web. Sin escribir ni una línea. Desde 99 €/mes.
 👉 Demo de 15 min.
 
@@ -122,7 +132,7 @@ No te cobramos horas de personas ni te mandamos informes que nadie entiende: Aut
 | Día | Qué |
 |---|---|
 | D-3 | Me pasas los clips + grabaciones de pantalla |
-| D-2 | Te entrego los 25 vídeos editados para revisar |
+| D-2 | Te entrego los 29 vídeos editados para revisar |
 | D-1 | Cambios + monto campaña, formulario y píxel |
 | D1-D7 | Test de hooks en frío |
 | D5-D14 | Retargeting (consideración y decisión) |

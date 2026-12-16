@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guion AutoAd SEO</title>
+<meta name="claude:search" content="Plan de anuncios en vídeo para un servicio de SEO con IA: calculadora de inversión diaria en Meta Ads según el coste de adquisición de cliente, regla de reinversión y simulación a 12 meses. Incluye la hoja de grabación con hooks por etapa del embudo que se marcan al grabarlos, la matriz de creativos y el plan de campaña. Parecido a una calculadora de unit economics junto a un guion de teleprompter.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#16191c);--ink:light-dark(#111,#eef1f3);--panel:light-dark(#d5dbe0,#23282d);--mut:light-dark(#4a535b,#a9b2ba);--red:#e8251a;--line:light-dark(#c3cad0,#343b42)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(34px,6vw,52px);font-weight:800}h2{font-size:clamp(26px,4vw,36px)}h3{font-size:21px;margin-top:1.4em}h4{font-size:17px;margin:1.6em 0 .4em}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.w{max-width:1240px;margin:auto}.top{background:var(--panel)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,48px);align-items:start}
+.big{background:#111;color:#fff;padding:clamp(20px,3vw,30px);margin-top:18px}
+.big strong{display:block;font:800 clamp(56px,10vw,100px)/1 "Inter Tight",sans-serif;color:var(--red)}.big p{margin:.6em 0 0;color:#d5dbe0}
+.hb{display:grid;grid-template-columns:4em minmax(0,1fr) 2.2em 5.6em;gap:8px;align-items:center;font-size:14px;margin:5px 0}
+.bar{height:18px;background:var(--bg)}.bar i{display:block;height:100%;background:var(--ink)}.hb:last-child .bar i{background:var(--red)}
+.n{text-align:right;font-weight:600}.d{color:var(--mut);text-align:right}.key{font-size:14px;color:var(--mut)}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);font-weight:600}nav a{color:var(--ink)}
+.rule{font:700 clamp(20px,3vw,28px)/1.25 "Inter Tight",sans-serif;padding:18px 20px;border-left:6px solid var(--red);background:var(--panel);margin:0 0 24px}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.ins{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 16px}
+.in{display:grid;gap:4px;font-size:14px;color:var(--mut)}.f{display:flex;align-items:center;gap:6px}
+.in input{width:100%;font:16px Inter,sans-serif;padding:10px;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.in em{font-style:normal;color:var(--ink);white-space:nowrap}
+input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.k{background:var(--panel);padding:14px}.k b{display:block;font:800 30px/1.1 "Inter Tight",sans-serif}.k span{font-size:14px;color:var(--mut)}
+.k.hot{background:#111;color:#fff}.k.hot b{color:var(--red)}.k.hot span{color:#d5dbe0}
+#verd{font-weight:600;margin:14px 0 0}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+label.r{display:grid;grid-template-columns:28px 3.6em minmax(0,1fr);gap:8px;padding:14px 0;border-top:1px solid var(--line);cursor:pointer}
+label.r input{width:22px;height:22px;margin-top:3px;accent-color:var(--red)}
+label.r q{display:block;font-size:19px;line-height:1.35;quotes:none;font-weight:600}
+label.r small{display:block;color:var(--mut);font-size:14px;margin-top:4px}label.r .g{color:var(--ink)}
+label.r.hold q{color:var(--mut)}label.r:has(input:checked) q{text-decoration:line-through;opacity:.5}
+.t{display:inline-block;font-style:normal;font-size:13px;font-weight:600;background:var(--ink);color:var(--bg);padding:1px 7px;margin:0 6px 4px 0}
+h3.ses{border-top:4px solid var(--ink);padding-top:12px;margin-top:2em}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
+td.num,th.num{text-align:right;white-space:nowrap}#simt th{white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(16px,3vw,32px)}
+.ph{background:var(--panel);padding:20px}.ph b{color:var(--red)}
+details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;min-height:28px}details p{margin:.5em 0 0}
+blockquote{margin:0 0 14px;padding:12px 16px;border-left:4px solid var(--ink);background:var(--panel)}
+.scroll{overflow-x:auto}
+@media(max-width:820px){.hero,.calc{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<section class="band top"><div class="w hero">
+<div><h1>Cada cliente paga su propio anuncio</h1>
+<p>Un cliente nuevo deja %%AUTOF%% el día que firma (puesta en marcha + primera cuota). Si conseguirlo nos cuesta menos que eso en Meta, crecer no gasta caja: cada cliente financia el siguiente.</p>
+<div class="big"><strong>300 €</strong><p>CAC objetivo. Techo: 400 €. Antes de escalar, se valida con 300 € en 14 días.</p></div></div>
+<div><h2>Clientes activos si reinvertimos</h2>%%HERO_BARS%%
+<p class="key">Regla equilibrada con CAC de 300 €: en el mes 12, unos %%M12%% clientes y %%MRR12%% al mes de cuotas. A la derecha, el gasto diario en Meta de cada mes. Es una estimación con supuestos (8 % de bajas al mes, 10 €/mes de servicio, CAC que empeora al escalar); cámbialos en la calculadora.</p></div>
+</div></section>
+
+<nav class="scroll"><a href="#inversion">Inversión</a><a href="#grabar">Grabar</a><a href="#creativos">Creativos</a><a href="#campana">Campaña</a><a href="#necesito">Lo que necesito</a></nav>
+
+<section class="band" id="inversion"><div class="w">
+<h2>Cuánto meter cada día</h2>
+<p class="rule">Presupuesto diario = 15 € + 10 € por cada cliente nuevo de los últimos 30 días + 1 € por cada cliente activo</p>
+<p>Cada cliente que entra sube el gasto 10 €/día durante un mes: es lo que pagó al firmar, reinvertido. Y deja 1 €/día para siempre, un tercio de su margen. Si el CAC real de 30 días pasa de 400 €, se congela la regla y se vuelve a 15 €/día hasta arreglarlo.</p>
+<div class="calc">
+<div><h3>Tus números</h3><div class="ins">%%CALC%%</div><p><button type="button" id="reset">Volver a los valores por defecto</button></p></div>
+<div><h3>Resultado</h3><div class="out">
+<div class="k hot"><b id="o-dia">–</b><span>al día para el objetivo de clientes</span></div>
+<div class="k"><b id="o-cpl">–</b><span>coste por lead máximo</span></div>
+<div class="k"><b id="o-leads">–</b><span>leads al mes necesarios</span></div>
+<div class="k"><b id="o-caja">–</b><span>caja que deja un cliente al firmar</span></div>
+<div class="k"><b id="o-pay">–</b><span>meses para recuperar el CAC</span></div>
+<div class="k"><b id="o-ltv">–</b><span>valor de vida de un cliente (margen)</span></div>
+</div>
+<p id="verd"></p>
+<p class="key">CAC máximo según criterio: <span id="o-max"></span></p></div>
+</div>
+<h3>Simulación a 12 meses aplicando la regla</h3>
+<p class="key">Mes 1 = validación de 300 €. El CAC sube un 15 % cada vez que se dobla el gasto por encima de 30 €/día (supuesto), y el gasto nunca pasa de la capacidad ni del techo de CAC.</p>
+<div class="scroll"><table id="simt"><thead><tr><th>Mes</th><th class="num">Gasto diario</th><th class="num">CAC real</th><th class="num">Nuevos</th><th class="num">Activos</th><th class="num">Cuota mensual</th><th class="num">Caja acumulada</th></tr></thead><tbody></tbody></table></div>
+<h3>Fases</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Fase</th><th>Gasto</th><th>Pasa a la siguiente si…</th><th>Se para si…</th></tr></thead><tbody>
+<tr><td>0 · Validación</td><td>300 € en 14 días</td><td>1 cliente o más, o 5 demos con buena pinta</td><td>Menos de 3 demos: fallan anuncios u oferta</td></tr>
+<tr><td>1 · Confirmación</td><td>Regla con base 15 €/día</td><td>3 clientes con CAC de 400 € o menos</td><td>CAC de más de 450 € tras 600 € más</td></tr>
+<tr><td>2 · Crecimiento</td><td>Regla con base 15-30 €/día</td><td>10 clientes con CAC de 300 € o menos y menos de 10 % de bajas</td><td>CAC de 30 días por encima de 400 €</td></tr>
+<tr><td>3 · Escala</td><td>Regla, con tope por capacidad</td><td>—</td><td>Agenda de demos llena o CAC por encima de 350 €</td></tr>
+</tbody></table></div>
+<p class="key">Si hay demos pero no clientes, el problema no está en Meta sino en la demo o el precio: no se sube presupuesto hasta arreglarlo. Revisa que la cuenta publicitaria tenga el NIF-IVA de la empresa; sin él, Meta puede añadir IVA al gasto.</p>
+</div></section>
+
+<section class="band top" id="grabar"><div class="w">
+<h2>Hoja de grabación</h2>
+<p>%%NLINES%% frases cortas y %%NVIS%% hooks visuales. La sesión 1 (%%N1%% tomas) basta para lanzar; la 2 se graba cuando la campaña pida hooks nuevos. Móvil vertical a la altura de los ojos, luz de ventana de frente, mismo sitio y misma ropa. Un clip por frase, con un segundo quieto antes y después. Las frases en gris no se graban hasta resolverlas. Llevas <b id="prog"></b>.</p>
+%%REC%%
+</div></section>
+
+<section class="band" id="creativos"><div class="w">
+<h2>%%NADS%% creativos para lanzar, %%COMBOS%% combinaciones posibles</h2>
+<p>%%NHOOKS%% hooks hablados de %%NTIPOS%% tipos y %%NVIS%% visuales. Cada hook dice con qué cuerpos enlaza bien, así que cambiar un anuncio que no funciona no pide volver a grabar.</p>
+<ul>%%BODIES%%</ul>
+<div class="scroll"><table class="stack"><thead><tr><th>Creativo</th><th>Conjunto</th><th>Visual</th><th>Hook</th><th>Cuerpo</th><th>Duración</th></tr></thead><tbody>%%ROWS%%</tbody></table></div>
+<h3>Guion completo de cada creativo</h3>
+%%SCRIPTS%%
+</div></section>
+
+<section class="band top" id="campana"><div class="w">
+<h2>Validación: 14 días y 300 €</h2>
+<div class="cols">
+<div class="ph"><h3>Frío · días 1-7 · 140 €</h3><p>Formulario instantáneo de mayor intención. España, 27-60, Advantage+. Cuatro conjuntos a <b>5 €/día</b>: dolor (AD01-05), no somos agencia (AD06-09), precio (AD10-13) y sectores (AD14-18).</p></div>
+<div class="ph"><h3>Frío · días 8-14 · 119 €</h3><p>Los 3-5 mejores por coste por lead cualificado, a <b>17 €/día</b>. Los que fallen se cambian por hooks de reserva.</p></div>
+<div class="ph"><h3>Retargeting · días 5-14 · 40 €</h3><p><b>4 €/día</b> a quien vio el 50 % de un vídeo. Consideración (AD19-25) y decisión (AD26-29).</p></div>
+<div class="ph"><h3>Reglas diarias</h3><p>Apago un anuncio con hook rate por debajo del 20 % tras 8 €, CTR por debajo del 0,5 % tras 10 € o sin leads tras 20 €. Nada se toca las primeras 48 h.</p></div>
+</div>
+<h3>Formulario: el precio se enseña dentro</h3>
+<p>Intro: «Planes desde 99 €/mes + 199 € de puesta en marcha (IVA no incluido)». Preguntas: ¿tienes web? (WordPress / otra / no, que se descarta) · URL · sector · ¿te encaja invertir desde 99 €/mes? (sí / quiero ver la demo / ahora no). Al final, el botón para agendar la demo.</p>
+<p class="key">Un lead reciente con demo se cayó al conocer la puesta en marcha, y su confirmación de reserva entró en spam: hay que revisar ese flujo antes de lanzar.</p>
+<h3>Textos del anuncio</h3>
+<blockquote>Tu web lleva meses parada y Google lo nota. AutoAd pone a trabajar agentes de IA en tu SEO: investigan lo que busca tu cliente, escriben artículos optimizados y los publican en tu web. Todos los días. Tú no escribes nada. Desde 99 €/mes. Pide una demo de 15 minutos con tu web.</blockquote>
+<blockquote>¿Cuánto te cuesta un artículo SEO? Con AutoAd, por 99 €/mes tu web publica unos 90 al mes. Investigación de palabras clave, redacción y publicación automática con IA. Puesta en marcha 199 € (pago único). IVA no incluido.</blockquote>
+<blockquote>No somos una agencia de marketing. No te cobramos horas de personas ni te mandamos informes que nadie entiende: AutoAd son agentes de IA que publican artículos SEO en tu web cada día, y los ves el mismo día. Desde 99 €/mes. Demo de 15 minutos con tu web.</blockquote>
+<blockquote>Si tienes una clínica, tus pacientes ya te buscan en Google: «cuánto cuesta un implante», «duele una endodoncia»… Cada una de esas búsquedas puede ser un artículo en tu web. AutoAd los investiga, los escribe y los publica por ti, cada día. Desde 99 €/mes. Demo de 15 minutos con tu web.</blockquote>
+<h3>Tras el lead, aquí se decide el CAC</h3>
+<p>Llamada en menos de 5 minutos; si no lo coge, WhatsApp. Antes de la demo sacamos 5-10 búsquedas reales de su sector y ciudad. Seguimiento los días 1, 3 y 7. Cada lead se apunta con el creativo que lo trajo, para saber qué hook da clientes y no solo leads.</p>
+</div></section>
+
+<section class="band" id="necesito"><div class="w">
+<h2>Lo que necesito de ti</h2>
+<ul>
+<li>Los clips de la sesión 1, en una carpeta de Google Drive.</li>
+<li>Atrezo para los hooks visuales: hoja impresa con una web, papelera, móvil, portátil, folio «FACTURA AGENCIA», moneda de 1 €, pósits y rotulador, americana o corbata, calendario o libreta, 5 folios y un paquete de folios, taza de café y bolígrafo.</li>
+<li>Grabaciones de pantalla reales de AutoAd: el panel, las palabras clave, un artículo escribiéndose y uno publicado (30-60 s cada una).</li>
+<li>Confirmar si hay permanencia, con qué plataformas web funciona y qué se configura en la puesta en marcha (OFE08, OBJ07, OBJ05 y PAS01).</li>
+<li>Vuestra historia real de por qué creasteis AutoAd, para adaptar FUN01-FUN03.</li>
+<li>El coste real de servicio por cliente (APIs) y, en cuanto haya clientes, las bajas: son los dos supuestos que más mueven cuánto podemos invertir.</li>
+<li>Acceso a la cuenta publicitaria de Meta, la página, el píxel y el formulario.</li>
+</ul></div></section>
+
+<script>{
+const K='autoad-grabadas',KC='autoad-calc';
+const box=[...document.querySelectorAll('input[data-id]')],prog=document.getElementById('prog');
+let s={};try{s=JSON.parse(localStorage.getItem(K)||'{}')}catch(x){}
+const show=()=>{prog.textContent=box.filter(b=>b.checked).length+' de '+box.length+' tomas'};
+box.forEach(b=>{b.checked=!!s[b.dataset.id];b.addEventListener('change',()=>{s[b.dataset.id]=b.checked;try{localStorage.setItem(K,JSON.stringify(s))}catch(x){}show()})});
+show();
+
+const ids=['cac','obj','conv','setup','cuota','serv','churn','base','pnew','pact','tope','techo'];
+const el=i=>document.getElementById('k-'+i),def={};ids.forEach(i=>def[i]=el(i).value);
+try{const c=JSON.parse(localStorage.getItem(KC)||'{}');ids.forEach(i=>{if(c[i]!=null)el(i).value=c[i]})}catch(x){}
+const fmt=x=>String(Math.round(Math.abs(x)<.5?0:x)).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' €';
+const ELAST=%%ELAST%%;
+function sim(p){let act=0,caja=0,min=0,g=300;const out=[];const cr=gd=>p.cac*Math.max(1,gd/30)**ELAST;
+for(let m=1;m<=12;m++){let n=0;while(g>0&&(g/cr(g/30)>p.tope||cr(g/30)>Math.max(p.techo,p.cac))&&n++<500)g*=.98;
+const c=cr(g/30),nu=g/c;act=act*(1-p.churn)+nu;const mrr=act*p.cuota;caja+=nu*p.setup+mrr-act*p.serv-g;min=Math.min(min,caja);
+out.push({m,gd:g/30,c,nu,act,mrr,caja});g=30*(p.base+p.pnew*nu+p.pact*act)}return{out,min}}
+function run(){
+const p={};ids.forEach(i=>{const v=parseFloat(el(i).value);p[i]=isFinite(v)?v:parseFloat(def[i])});
+p.conv/=100;p.churn=Math.max(p.churn,.1)/100;
+const marg=p.cuota-p.serv,caja=p.setup+p.cuota-p.serv,ltv=p.setup+marg/p.churn,falta=p.cac-caja;
+const pay=falta<=0?0:1+falta/Math.max(marg,1);
+document.getElementById('o-dia').textContent=fmt(p.obj*p.cac/30);
+document.getElementById('o-cpl').textContent=fmt(p.cac*p.conv);
+document.getElementById('o-leads').textContent=p.conv>0?Math.ceil(p.obj/p.conv):'–';
+document.getElementById('o-caja').textContent=fmt(caja);
+document.getElementById('o-pay').textContent=pay===0?'0':pay.toFixed(1).replace('.',',');
+document.getElementById('o-ltv').textContent=fmt(ltv);
+document.getElementById('o-max').textContent='autofinanciado '+fmt(caja)+' · recuperado en 3 meses '+fmt(p.setup+3*marg)+' · valor de vida ÷ 3 '+fmt(ltv/3)+'.';
+const v=document.getElementById('verd');
+v.textContent=p.cac<=caja?'Con este CAC cada cliente paga su anuncio el día que firma: se puede reinvertir sin adelantar caja.'
+:p.cac>=p.techo&&p.cac<=ltv/3?'Estás en el techo: mantén el gasto en unos 30 €/día y trabaja en bajar el CAC antes de escalar.'
+:p.cac<=Math.min(p.techo,ltv/3)?'CAC sano: se recupera en '+pay.toFixed(1).replace('.',',')+' meses de cuota. Se puede escalar, con algo de caja adelantada.'
+:'CAC demasiado alto para estos supuestos: no escales; mejora creativos, formulario o demo.';
+const r=sim(p),tb=document.querySelector('#simt tbody');
+tb.innerHTML=r.out.map(f=>'<tr><td>'+f.m+'</td><td class="num">'+(f.m===1?'21 € · 14 días':fmt(f.gd))+'</td><td class="num">'+fmt(f.c)+'</td><td class="num">'+f.nu.toFixed(1).replace('.',',')+'</td><td class="num">'+f.act.toFixed(0)+'</td><td class="num">'+fmt(f.mrr)+'</td><td class="num">'+fmt(f.caja)+'</td></tr>').join('')
++'<tr><td colspan="7">Lo máximo que hay que adelantar en el año: <b>'+fmt(-r.min)+'</b></td></tr>';
+const c={};ids.forEach(i=>c[i]=el(i).value);try{localStorage.setItem(KC,JSON.stringify(c))}catch(x){}}
+ids.forEach(i=>el(i).addEventListener('input',run));
+document.getElementById('reset').addEventListener('click',()=>{ids.forEach(i=>el(i).value=def[i]);run()});
+run();
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>

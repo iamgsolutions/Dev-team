@@ -27,7 +27,7 @@ Con 1 cliente (CAC 300 €) ya estamos en objetivo. Lo que decide entre 1 y 5 se
 
 **Objetivo:** Clientes potenciales → **Formulario instantáneo (tipo «Mayor intención»)**. Con 300 € necesitamos volumen de datos rápido; la calidad la filtran las preguntas y el precio dentro del formulario.
 
-**Ubicación:** España. **Edad:** 27-60. **Público:** Advantage+ con sugerencias (propietarios de pequeñas empresas, emprendimiento, marketing digital, WordPress). **Ubicaciones:** Advantage+ (manda Reels y Stories en IG/FB).
+**Ubicación:** España. **Edad:** 27-60. **Público:** Advantage+ con sugerencias (propietarios de pequeñas empresas, emprendimiento, marketing digital, WordPress, Shopify). **Ubicaciones:** Advantage+ (manda Reels y Stories en IG/FB).
 
 ### Frío (TOFU) · test de hooks (días 1-7) · 140 €
 
@@ -36,7 +36,7 @@ Presupuesto por conjunto (ABO), así cada ángulo recibe dinero aunque Meta pref
 | Conjunto | Ángulo | Creativos | Presupuesto |
 |---|---|---|---|
 | TOFU 1 | Dolor / web parada | AD01-AD05 | 5 €/día |
-| TOFU 2 | No somos una agencia | AD06-AD09 | 5 €/día |
+| TOFU 2 | No somos una agencia (y el equipo de una agencia, en agentes) | AD06-AD09, AD30-AD31 | 5 €/día |
 | TOFU 3 | Precio | AD10-AD13 | 5 €/día |
 | TOFU 4 | Sectores (clínicas, despachos, reformas, inmobiliarias, tiendas online) | AD14-AD18 | 5 €/día |
 
@@ -77,7 +77,7 @@ Se pasa a la regla de reinversión de `FINANZAS.md`: **15 €/día + 10 €/día
 **Intro:** «AutoAd publica cada día artículos SEO en tu web con agentes de IA. Planes desde 99 €/mes + 199 € de puesta en marcha (IVA no incluido). Déjanos tus datos y te enseñamos una demo de 15 min con tu web.»
 
 Preguntas:
-1. ¿Tu empresa tiene página web? → *Sí, en WordPress* / *Sí, en otra plataforma* / *No tengo web* (**descartado**)
+1. ¿Tu empresa tiene página web? → *Sí, en Shopify* / *Sí, en WordPress* / *Sí, en otra plataforma* / *No tengo web* (**descartado**)
 2. ¿Cuál es tu web? (texto)
 3. ¿A qué se dedica tu empresa? → *Servicios locales (clínica, despacho, reformas…)* / *Tienda online* / *Agencia o desarrollador web* / *Otro*
 4. ¿Te encaja una inversión desde 99 €/mes? → *Sí* / *Quiero ver la demo antes* / *Ahora mismo no* (**baja prioridad**)
@@ -87,7 +87,7 @@ Preguntas:
 
 > Por qué enseñamos el precio: un lead reciente con demo agendada tenía 200 € de presupuesto total y se cayó al conocer la puesta en marcha. Mejor filtrar en el formulario que perder una demo. Y la confirmación de esa reserva entró en spam: hay que revisar ese flujo antes de lanzar.
 
-> Las agencias o desarrolladores web que entren van al programa de partners (15 % recurrente), no al plan directo.
+> Las agencias o desarrolladores web que entren van al programa de partners (15 % recurrente), no al plan directo. Para ellos hay creativos propios (AD32-AD34) en una campaña aparte, cuando la validación termine: ver `AGENTES_SEO.md`.
 
 ## 5. Textos del anuncio (se combinan con cualquier vídeo)
 
@@ -125,14 +125,14 @@ Cada una de esas búsquedas puede ser un artículo en tu web. AutoAd los investi
 1. **Minuto 0-5:** llamada. Si no lo coge, WhatsApp: «Hola [nombre], soy [tu nombre] de AutoAd. Acabas de pedir info para [web]. ¿Te va bien que te enseñe la demo hoy o mañana? Son 15 min.»
 2. **Antes de la demo:** sacamos 5-10 búsquedas reales de su sector y ciudad para enseñarle *su* oportunidad, no una demo genérica.
 3. **Seguimiento:** día 1, 3 y 7 si no agenda o no cierra.
-4. Todo lead apuntado en un CRM (estado, origen = AD01…AD20) para saber qué hook trae clientes y no solo leads.
+4. Todo lead apuntado en un CRM (estado, origen = AD01…AD31) para saber qué hook trae clientes y no solo leads.
 
 ## 7. Calendario
 
 | Día | Qué |
 |---|---|
 | D-3 | Me pasas los clips + grabaciones de pantalla |
-| D-2 | Te entrego los 29 vídeos editados para revisar |
+| D-2 | Te entrego los 31 vídeos editados para revisar |
 | D-1 | Cambios + monto campaña, formulario y píxel |
 | D1-D7 | Test de hooks en frío |
 | D5-D14 | Retargeting (consideración y decisión) |

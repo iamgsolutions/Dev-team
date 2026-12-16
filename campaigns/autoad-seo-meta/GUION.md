@@ -1,6 +1,6 @@
 # Hoja de grabación · AutoAd SEO
 
-137 frases cortas en dos sesiones. La sesión 1 (99 frases) basta para lanzar la campaña.
+161 frases cortas en dos sesiones. La sesión 1 (108 frases) basta para lanzar la campaña.
 Mismo sitio, misma luz, misma ropa. Un clip por frase, en este orden. Los hooks, dos tomas (seria y con energía).
 Las frases marcadas [CONFIRMAR], [ADAPTA] o [SOLO con datos reales] no se graban hasta resolverlas.
 
@@ -60,6 +60,14 @@ _Gráfico (lo pongo yo en edición):_ Cafetera con contador de cafés vs web con
 **T28** _(antes y después)_ · Tu web hoy: cinco páginas. Tu web en tres meses: más de doscientas cincuenta.  
 _Cómo decirlo:_ Una mano para 'hoy', otra para 'en tres meses'.  
 _Gráfico (lo pongo yo en edición):_ 5 tarjetas → muro de 270 páginas.
+
+**T31** _(lista)_ · Investigador, redactor y maquetador. Tres sueldos. O tres agentes de IA.  
+_Cómo decirlo:_ Tres golpes con los dedos, pausa antes de 'O'.  
+_Gráfico (lo pongo yo en edición):_ 3 tarjetas de persona con '€/hora' que se giran y son 3 robots.
+
+**T32** _(pregunta)_ · ¿Cuántas personas hacen falta para publicar un artículo SEO cada día?  
+_Cómo decirlo:_ Pregunta de verdad, ceja levantada.  
+_Gráfico (lo pongo yo en edición):_ Contador de personas subiendo: 1, 2, 3…
 
 **SCLI** _(sector)_ · Si tienes una clínica dental o estética, tus pacientes ya te están buscando en Google.  
 _Cómo decirlo:_ Llamada al sector (clínicas). Bata o recepción de clínica de fondo, si puedes.  
@@ -244,6 +252,33 @@ _Cómo decirlo:_ Pausa antes de 'Es un sistema'.
 _Gráfico (lo pongo yo en edición):_ Logo AutoAd.
 
 
+## EL EQUIPO DE UNA AGENCIA, EN AGENTES
+
+**EQ01** · Una agencia SEO es un equipo: alguien investiga, alguien escribe, alguien publica.  
+_Cómo decirlo:_ Tres dedos, uno por puesto.  
+_Gráfico (lo pongo yo en edición):_ 3 puestos: Investiga · Escribe · Publica, con una persona en cada uno.
+
+**EQ02** · Y cada hora de ese equipo la pagas tú.  
+_Cómo decirlo:_ Señala a cámara en 'tú'.  
+_Gráfico (lo pongo yo en edición):_ Taxímetro de euros corriendo.
+
+**EQ03** · Nosotros pusimos un agente de IA en cada puesto.  
+_Cómo decirlo:_ Más energía.  
+_Gráfico (lo pongo yo en edición):_ Cada persona se cambia por un agente.
+
+**EQ04** · Más barato: no pagas horas.  
+_Cómo decirlo:_ Dedo 1.  
+_Gráfico (lo pongo yo en edición):_ Rótulo 'MÁS BARATO'.
+
+**EQ05** · Más rápido: se publica cada día, no cada mes.  
+_Cómo decirlo:_ Dedo 2, remarca 'cada día'.  
+_Gráfico (lo pongo yo en edición):_ Rótulo 'MÁS RÁPIDO' + calendario.
+
+**EQ06** · Y mejor: cada artículo responde a una búsqueda real de tu cliente.  
+_Cómo decirlo:_ Dedo 3, más lento.  
+_Gráfico (lo pongo yo en edición):_ Rótulo 'MEJOR' + lupa sobre una búsqueda.
+
+
 ## CÓMO FUNCIONA
 
 **MEC02** · AutoAd: agentes de IA que trabajan el SEO de tu web.  
@@ -251,7 +286,7 @@ _Cómo decirlo:_ Frase clave, clara.
 _Gráfico (lo pongo yo en edición):_ 3 agentes: Investiga / Escribe / Publica.
 
 **PAS01** · Paso uno: lo conectamos a tu web y le explicamos tu negocio.  
-_Cómo decirlo:_ Dedo 1. [CONFIRMAR qué se configura].  
+_Cómo decirlo:_ Dedo 1. Confirmado: en la alta analiza tu web y crea el perfil del negocio.  
 _Gráfico (lo pongo yo en edición):_ Enchufe web ↔ AutoAd.
 
 **MEC03** · Investigan qué busca tu cliente en Google.  
@@ -382,13 +417,17 @@ _Gráfico (lo pongo yo en edición):_ Búsqueda real → artículo.
 _Cómo decirlo:_ Pregunta del cliente.  
 _Gráfico (lo pongo yo en edición):_ Bocadillo.
 
-**OBJ05** · En la puesta en marcha lo configuramos con tu negocio y tus servicios.  
-_Cómo decirlo:_ [CONFIRMAR qué se configura].  
-_Gráfico (lo pongo yo en edición):_ Ficha de negocio rellenándose.
+**OBJ05** · En la puesta en marcha analizamos tu web y creamos el perfil de tu negocio.  
+_Cómo decirlo:_ Confirmado en la guía de instalación. Tranquilo, enumerando.  
+_Gráfico (lo pongo yo en edición):_ Ficha de negocio rellenándose: Servicios · Público · Tono · Lo que no se puede decir.
 
 **OBJ06** · ¿Tengo que hacer algo yo? No. Funciona solo.  
 _Cómo decirlo:_ Pregunta y respuesta.  
 _Gráfico (lo pongo yo en edición):_ Lista de tareas vacía ✓.
+
+**OBJ08** · Y si quieres, revisas cada artículo antes de que se publique.  
+_Cómo decirlo:_ Confirmado (modo revisión). Mano abierta, opcional.  
+_Gráfico (lo pongo yo en edición):_ Borrador con botón 'Aprobar'.
 
 
 ## PRUEBA
@@ -417,7 +456,7 @@ _Cómo decirlo:_ Reversión de riesgo, sonrisa.
 _Gráfico (lo pongo yo en edición):_ Dos caminos: 'Activar' / 'Ideas gratis'.
 
 
-## LLAMADAS A LA ACCIÓN (CTT frío · CTM consideración · CTB decisión)
+## LLAMADAS A LA ACCIÓN (CTT frío · CTM consideración · CTB decisión · CTP partners)
 
 **CTT01** · Pulsa el botón y te enseño una demo de quince minutos.  
 _Cómo decirlo:_ CTA frío, señala abajo.  
@@ -495,6 +534,9 @@ _Atrezo:_ Taza (y cafetera si hay) · _Edición:_ Contador de cafés subiendo.
 **V18** · Miras el móvil en silencio unos segundos y lo giras a cámara.  
 _Atrezo:_ Móvil · _Edición:_ Pantalla '0 llamadas'.
 
+**V19** · Arrancas de un tirón tres pósits pegados a cámara: Investiga, Escribe, Publica.  
+_Atrezo:_ 3 pósits escritos · _Edición:_ Cada pósit vuela y se convierte en el icono de un agente.
+
 
 # SESIÓN 2 · Ampliación (cuando la campaña pida hooks nuevos)
 
@@ -564,6 +606,18 @@ _Gráfico (lo pongo yo en edición):_ Web con nota adhesiva 'olvidada'.
 _Cómo decirlo:_ Dos preguntas, la segunda más lenta.  
 _Gráfico (lo pongo yo en edición):_ Contador de clientes en 0.
 
+**T33** _(comparación)_ · Las agencias SEO venden horas. Nosotros, artículos publicados.  
+_Cómo decirlo:_ Contraste, firme. Sin atacar.  
+_Gráfico (lo pongo yo en edición):_ Pantalla partida: reloj / artículo publicado.
+
+**T34** _(curiosidad)_ · Así trabaja una agencia SEO por dentro. Y así lo hacen nuestros agentes de IA.  
+_Cómo decirlo:_ Como quien enseña un secreto.  
+_Gráfico (lo pongo yo en edición):_ Organigrama de agencia que se convierte en 3 agentes.
+
+**T35** _(antes y después)_ · Lo que hacía un equipo de tres personas, ahora lo hacen agentes de IA. Cada día.  
+_Cómo decirlo:_ Seguro, remarca 'cada día'.  
+_Gráfico (lo pongo yo en edición):_ 3 siluetas que se desvanecen y quedan 3 agentes.
+
 
 ## HOOKS · CONSIDERACIÓN (ya nos ha visto)
 
@@ -623,6 +677,29 @@ _Cómo decirlo:_ Como abriendo el telón.
 _Gráfico (lo pongo yo en edición):_ Telón abriéndose sobre un calendario.
 
 
+## HOOKS · PARTNERS (agencias y desarrolladores web; campaña aparte)
+
+**AG01** _(dolor)_ · Haces la web, cobras una vez y no vuelves a cobrar a ese cliente.  
+_Cómo decirlo:_ Dolor, cansado.  
+_Gráfico (lo pongo yo en edición):_ Una factura sola y luego meses vacíos.
+
+**AG02** _(frustración)_ · Tu cliente te pide SEO y no tienes a nadie para escribir cada día.  
+_Cómo decirlo:_ Frustración real.  
+_Gráfico (lo pongo yo en edición):_ Mensaje de cliente: '¿y el SEO?'.
+
+**AG03** _(llamada a quién)_ · Si haces webs para empresas, este vídeo es para ti.  
+_Cómo decirlo:_ Señala a cámara.  
+_Gráfico (lo pongo yo en edición):_ Rótulo 'AGENCIAS Y DESARROLLADORES'.
+
+**AG04** _(humor)_ · Cuando el cliente te pregunta por qué su web nueva no sale en Google.  
+_Cómo decirlo:_ Actúa: miras el móvil, resoplas.  
+_Gráfico (lo pongo yo en edición):_ Rótulo 'POV' + WhatsApp del cliente.
+
+**AG05** _(oferta)_ · Cobra cada mes por las webs que ya has hecho.  
+_Cómo decirlo:_ Promesa, seguro.  
+_Gráfico (lo pongo yo en edición):_ Calendario con euros cada mes.
+
+
 ## RELANZAR LA ATENCIÓN (a mitad de vídeo)
 
 **RH03** · Pero lo importante no es eso.  
@@ -656,6 +733,33 @@ _Cómo decirlo:_ [ADAPTA]. Orgullo tranquilo.
 _Gráfico (lo pongo yo en edición):_ Agentes trabajando.
 
 
+## PROGRAMA DE PARTNERS
+
+**PA01** · AutoAd tiene un programa de partners para ti.  
+_Cómo decirlo:_ Explicativo.  
+_Gráfico (lo pongo yo en edición):_ Logo AutoAd + 'Partners'.
+
+**PA02** · Tú instalas AutoAd en las webs de tus clientes.  
+_Cómo decirlo:_ Claro.  
+_Gráfico (lo pongo yo en edición):_ Web del cliente ↔ AutoAd.
+
+**PA03** · Los ciento noventa y nueve euros de la instalación son para ti.  
+_Cómo decirlo:_ Remarca 'para ti'. [CONFIRMAR que las condiciones siguen vigentes].  
+_Gráfico (lo pongo yo en edición):_ 199 € entrando en tu cuenta.
+
+**PA04** · Y cada mes, un quince por ciento de lo que paga tu cliente, mientras siga.  
+_Cómo decirlo:_ Pausa en 'cada mes'. [CONFIRMAR condiciones].  
+_Gráfico (lo pongo yo en edición):_ 15 % repitiéndose mes a mes.
+
+**PA05** · Tu cliente publica artículos cada día, y tú no contratas a nadie.  
+_Cómo decirlo:_ Tranquilo.  
+_Gráfico (lo pongo yo en edición):_ Artículos cayendo en la web del cliente.
+
+**PA06** · Diez clientes en el plan de ciento noventa y nueve: casi dos mil euros de instalaciones y unos trescientos al mes.  
+_Cómo decirlo:_ Despacio, son números. [CONFIRMAR condiciones].  
+_Gráfico (lo pongo yo en edición):_ Cuenta: 10 × 199 € = 1.990 € · 10 × 15 % × 199 € ≈ 300 €/mes.
+
+
 ## OFERTA
 
 **OFE08** · Y sin permanencia.  
@@ -666,7 +770,7 @@ _Gráfico (lo pongo yo en edición):_ Sello 'Sin permanencia'.
 ## OBJECIONES
 
 **OBJ07** · Funciona con WordPress y con las webs más habituales.  
-_Cómo decirlo:_ [CONFIRMAR compatibilidad].  
+_Cómo decirlo:_ [CONFIRMAR compatibilidad: Shopify está confirmado; WordPress y el resto, no].  
 _Gráfico (lo pongo yo en edición):_ Logos solo de plataformas confirmadas.
 
 
@@ -675,6 +779,13 @@ _Gráfico (lo pongo yo en edición):_ Logos solo de plataformas confirmadas.
 **PRU02** · Esta es la web de un cliente. Mira su tráfico.  
 _Cómo decirlo:_ [SOLO con datos reales y permiso].  
 _Gráfico (lo pongo yo en edición):_ Gráfica real de Search Console.
+
+
+## LLAMADAS A LA ACCIÓN (CTT frío · CTM consideración · CTB decisión · CTP partners)
+
+**CTP01** · Pulsa el botón y te explico el programa en quince minutos.  
+_Cómo decirlo:_ CTA partners.  
+_Gráfico (lo pongo yo en edición):_ Flecha al botón + 'Programa de partners'.
 
 
 ## HOOKS VISUALES (1-2 s, sin hablar; abren el vídeo)

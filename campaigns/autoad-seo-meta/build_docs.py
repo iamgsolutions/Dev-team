@@ -13,19 +13,22 @@ TITLES = {
     "hook_tofu": "HOOKS · FRÍO (no nos conoce)",
     "hook_mofu": "HOOKS · CONSIDERACIÓN (ya nos ha visto)",
     "hook_bofu": "HOOKS · DECISIÓN (casi listo para la demo)",
+    "hook_partner": "HOOKS · PARTNERS (agencias y desarrolladores web; campaña aparte)",
     "sector": "SECTORES (ejemplos de búsquedas reales)",
     "problema": "PROBLEMA",
     "relanzar": "RELANZAR LA ATENCIÓN (a mitad de vídeo)",
     "agencia": "NO SOMOS UNA AGENCIA",
+    "equipo": "EL EQUIPO DE UNA AGENCIA, EN AGENTES",
     "mecanismo": "CÓMO FUNCIONA",
     "imagina": "IMAGINA TU WEB EN 3 MESES",
     "expectativas": "EXPECTATIVAS HONESTAS",
     "fundador": "POR QUÉ EXISTE AUTOAD",
+    "partners": "PROGRAMA DE PARTNERS",
     "oferta": "OFERTA",
     "objeciones": "OBJECIONES",
     "prueba": "PRUEBA",
     "demo": "LA DEMO",
-    "cta": "LLAMADAS A LA ACCIÓN (CTT frío · CTM consideración · CTB decisión)",
+    "cta": "LLAMADAS A LA ACCIÓN (CTT frío · CTM consideración · CTB decisión · CTP partners)",
 }
 SESIONES = {1: "SESIÓN 1 · Lo necesario para lanzar", 2: "SESIÓN 2 · Ampliación (cuando la campaña pida hooks nuevos)"}
 
@@ -93,7 +96,7 @@ def main() -> None:
          "## Cuerpos", ""]
     for key, b in data["cuerpos"].items():
         c.append(f"- **{key} · {b['etapa'].upper()} · {b['nombre']}** (~{secs(lines, b['lineas']):.0f} s): {' → '.join(b['lineas'])}")
-    c += ["", "## Creativos de la campaña", "",
+    c += ["", "## Creativos", "", "AD01-AD31 son de lanzamiento. AD32-AD34 son para la campaña de partners, que va aparte.", "",
           "| Creativo | Etapa | Conjunto | Visual | Hook | Cuerpo | Duración |", "|---|---|---|---|---|---|---|"]
     for ad in data["creativos"]:
         h = lines[ad["hook"]]

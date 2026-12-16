@@ -35,7 +35,7 @@ label.r input{width:22px;height:22px;margin-top:3px;accent-color:var(--red)}
 label.r q{display:block;font-size:19px;line-height:1.35;quotes:none;font-weight:600}
 label.r small{display:block;color:var(--mut);font-size:14px;margin-top:4px}label.r .g{color:var(--ink)}
 label.r.hold q{color:var(--mut)}label.r:has(input:checked) q{text-decoration:line-through;opacity:.5}
-.t{display:inline-block;font-style:normal;font-size:13px;font-weight:600;background:var(--ink);color:var(--bg);padding:1px 7px;margin:0 6px 4px 0}
+.t{display:inline-block;font-style:normal;font-size:13px;font-weight:600;background:var(--ink);color:var(--bg);padding:1px 7px;margin:0 6px 4px 0}.t.idea{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 h3.ses{border-top:4px solid var(--ink);padding-top:12px;margin-top:2em}
 table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
 td.num,th.num{text-align:right;white-space:nowrap}#simt th{white-space:nowrap}
@@ -56,7 +56,7 @@ blockquote{margin:0 0 14px;padding:12px 16px;border-left:4px solid var(--ink);ba
 <p class="key">Regla equilibrada con CAC de 300 €: en el mes 12, unos %%M12%% clientes y %%MRR12%% al mes de cuotas. A la derecha, el gasto diario en Meta de cada mes. Es una estimación con supuestos (8 % de bajas al mes, 10 €/mes de servicio, CAC que empeora al escalar); cámbialos en la calculadora.</p></div>
 </div></section>
 
-<nav class="scroll"><a href="#inversion">Inversión</a><a href="#grabar">Grabar</a><a href="#creativos">Creativos</a><a href="#campana">Campaña</a><a href="#necesito">Lo que necesito</a></nav>
+<nav class="scroll"><a href="#inversion">Inversión</a><a href="#grabar">Grabar</a><a href="#creativos">Creativos</a><a href="#campana">Campaña</a><a href="#agentes">Agentes</a><a href="#necesito">Lo que necesito</a></nav>
 
 <section class="band" id="inversion"><div class="w">
 <h2>Cuánto meter cada día</h2>
@@ -95,9 +95,10 @@ blockquote{margin:0 0 14px;padding:12px 16px;border-left:4px solid var(--ink);ba
 </div></section>
 
 <section class="band" id="creativos"><div class="w">
-<h2>%%NADS%% creativos para lanzar, %%COMBOS%% combinaciones posibles</h2>
+<h2>%%NLAUNCH%% creativos para lanzar, %%COMBOS%% combinaciones posibles</h2>
 <p>%%NHOOKS%% hooks hablados de %%NTIPOS%% tipos y %%NVIS%% visuales. Cada hook dice con qué cuerpos enlaza bien, así que cambiar un anuncio que no funciona no pide volver a grabar.</p>
 <ul>%%BODIES%%</ul>
+<p>Además, %%NPART%% creativos para agencias y desarrolladores web (AD32-AD34), que van en una campaña aparte: ver <a href="#agentes">Agentes</a>.</p>
 <div class="scroll"><table class="stack"><thead><tr><th>Creativo</th><th>Conjunto</th><th>Visual</th><th>Hook</th><th>Cuerpo</th><th>Duración</th></tr></thead><tbody>%%ROWS%%</tbody></table></div>
 <h3>Guion completo de cada creativo</h3>
 %%SCRIPTS%%
@@ -106,13 +107,13 @@ blockquote{margin:0 0 14px;padding:12px 16px;border-left:4px solid var(--ink);ba
 <section class="band top" id="campana"><div class="w">
 <h2>Validación: 14 días y 300 €</h2>
 <div class="cols">
-<div class="ph"><h3>Frío · días 1-7 · 140 €</h3><p>Formulario instantáneo de mayor intención. España, 27-60, Advantage+. Cuatro conjuntos a <b>5 €/día</b>: dolor (AD01-05), no somos agencia (AD06-09), precio (AD10-13) y sectores (AD14-18).</p></div>
+<div class="ph"><h3>Frío · días 1-7 · 140 €</h3><p>Formulario instantáneo de mayor intención. España, 27-60, Advantage+. Cuatro conjuntos a <b>5 €/día</b>: dolor (AD01-05), no somos agencia (AD06-09 y AD30-31, el equipo de una agencia en agentes), precio (AD10-13) y sectores (AD14-18).</p></div>
 <div class="ph"><h3>Frío · días 8-14 · 119 €</h3><p>Los 3-5 mejores por coste por lead cualificado, a <b>17 €/día</b>. Los que fallen se cambian por hooks de reserva.</p></div>
 <div class="ph"><h3>Retargeting · días 5-14 · 40 €</h3><p><b>4 €/día</b> a quien vio el 50 % de un vídeo. Consideración (AD19-25) y decisión (AD26-29).</p></div>
 <div class="ph"><h3>Reglas diarias</h3><p>Apago un anuncio con hook rate por debajo del 20 % tras 8 €, CTR por debajo del 0,5 % tras 10 € o sin leads tras 20 €. Nada se toca las primeras 48 h.</p></div>
 </div>
 <h3>Formulario: el precio se enseña dentro</h3>
-<p>Intro: «Planes desde 99 €/mes + 199 € de puesta en marcha (IVA no incluido)». Preguntas: ¿tienes web? (WordPress / otra / no, que se descarta) · URL · sector · ¿te encaja invertir desde 99 €/mes? (sí / quiero ver la demo / ahora no). Al final, el botón para agendar la demo.</p>
+<p>Intro: «Planes desde 99 €/mes + 199 € de puesta en marcha (IVA no incluido)». Preguntas: ¿tienes web? (Shopify / WordPress / otra / no, que se descarta) · URL · sector · ¿te encaja invertir desde 99 €/mes? (sí / quiero ver la demo / ahora no). Al final, el botón para agendar la demo.</p>
 <p class="key">Un lead reciente con demo se cayó al conocer la puesta en marcha, y su confirmación de reserva entró en spam: hay que revisar ese flujo antes de lanzar.</p>
 <h3>Textos del anuncio</h3>
 <blockquote>Tu web lleva meses parada y Google lo nota. AutoAd pone a trabajar agentes de IA en tu SEO: investigan lo que busca tu cliente, escriben artículos optimizados y los publican en tu web. Todos los días. Tú no escribes nada. Desde 99 €/mes. Pide una demo de 15 minutos con tu web.</blockquote>
@@ -123,13 +124,18 @@ blockquote{margin:0 0 14px;padding:12px 16px;border-left:4px solid var(--ink);ba
 <p>Llamada en menos de 5 minutos; si no lo coge, WhatsApp. Antes de la demo sacamos 5-10 búsquedas reales de su sector y ciudad. Seguimiento los días 1, 3 y 7. Cada lead se apunta con el creativo que lo trajo, para saber qué hook da clientes y no solo leads.</p>
 </div></section>
 
-<section class="band" id="necesito"><div class="w">
+<section class="band" id="agentes"><div class="w">
+%%AGENTES%%
+</div></section>
+
+<section class="band top" id="necesito"><div class="w">
 <h2>Lo que necesito de ti</h2>
 <ul>
 <li>Los clips de la sesión 1, en una carpeta de Google Drive.</li>
-<li>Atrezo para los hooks visuales: hoja impresa con una web, papelera, móvil, portátil, folio «FACTURA AGENCIA», moneda de 1 €, pósits y rotulador, americana o corbata, calendario o libreta, 5 folios y un paquete de folios, taza de café y bolígrafo.</li>
+<li>Atrezo para los hooks visuales: hoja impresa con una web, papelera, móvil, portátil, folio «FACTURA AGENCIA», moneda de 1 €, pósits y rotulador (tres escritos: Investiga, Escribe, Publica), americana o corbata, calendario o libreta, 5 folios y un paquete de folios, taza de café y bolígrafo.</li>
 <li>Grabaciones de pantalla reales de AutoAd: el panel, las palabras clave, un artículo escribiéndose y uno publicado (30-60 s cada una).</li>
-<li>Confirmar si hay permanencia, con qué plataformas web funciona y qué se configura en la puesta en marcha (OFE08, OBJ07, OBJ05 y PAS01).</li>
+<li>Confirmar si hay permanencia (OFE08) y si funciona con WordPress además de Shopify (OBJ07). Lo que se configura en la puesta en marcha ya lo saco de la guía de instalación.</li>
+<li>Confirmar que las condiciones de partners siguen vigentes (199 € de instalación para el partner y 15 % al mes) antes de grabar PA03, PA04 y PA06.</li>
 <li>Vuestra historia real de por qué creasteis AutoAd, para adaptar FUN01-FUN03.</li>
 <li>El coste real de servicio por cliente (APIs) y, en cuanto haya clientes, las bajas: son los dos supuestos que más mueven cuánto podemos invertir.</li>
 <li>Acceso a la cuenta publicitaria de Meta, la página, el píxel y el formulario.</li>

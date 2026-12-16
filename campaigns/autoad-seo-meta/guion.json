@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "producto": {
     "nombre": "AutoAd SEO",
     "que_es": "Agentes de IA que investigan palabras clave, redactan y publican cada día artículos optimizados en la web del cliente.",
@@ -23,7 +23,8 @@
   "etapas": {
     "tofu": "Frío: no nos conoce",
     "mofu": "Consideración: ya nos ha visto",
-    "bofu": "Decisión: casi listo para pedir demo"
+    "bofu": "Decisión: casi listo para pedir demo",
+    "partner": "Agencias y desarrolladores web (campaña aparte)"
   },
   "lineas": [
     {
@@ -395,6 +396,66 @@
       "tipo": "pregunta",
       "cuerpos": [
         "TA"
+      ],
+      "sesion": 2
+    },
+    {
+      "id": "T31",
+      "bloque": "hook_tofu",
+      "texto": "Investigador, redactor y maquetador. Tres sueldos. O tres agentes de IA.",
+      "nota": "Tres golpes con los dedos, pausa antes de 'O'.",
+      "grafico": "3 tarjetas de persona con '€/hora' que se giran y son 3 robots.",
+      "tipo": "lista",
+      "cuerpos": [
+        "TF"
+      ],
+      "sesion": 1
+    },
+    {
+      "id": "T32",
+      "bloque": "hook_tofu",
+      "texto": "¿Cuántas personas hacen falta para publicar un artículo SEO cada día?",
+      "nota": "Pregunta de verdad, ceja levantada.",
+      "grafico": "Contador de personas subiendo: 1, 2, 3…",
+      "tipo": "pregunta",
+      "cuerpos": [
+        "TF"
+      ],
+      "sesion": 1
+    },
+    {
+      "id": "T33",
+      "bloque": "hook_tofu",
+      "texto": "Las agencias SEO venden horas. Nosotros, artículos publicados.",
+      "nota": "Contraste, firme. Sin atacar.",
+      "grafico": "Pantalla partida: reloj / artículo publicado.",
+      "tipo": "comparación",
+      "cuerpos": [
+        "TF"
+      ],
+      "sesion": 2
+    },
+    {
+      "id": "T34",
+      "bloque": "hook_tofu",
+      "texto": "Así trabaja una agencia SEO por dentro. Y así lo hacen nuestros agentes de IA.",
+      "nota": "Como quien enseña un secreto.",
+      "grafico": "Organigrama de agencia que se convierte en 3 agentes.",
+      "tipo": "curiosidad",
+      "cuerpos": [
+        "TF"
+      ],
+      "sesion": 2
+    },
+    {
+      "id": "T35",
+      "bloque": "hook_tofu",
+      "texto": "Lo que hacía un equipo de tres personas, ahora lo hacen agentes de IA. Cada día.",
+      "nota": "Seguro, remarca 'cada día'.",
+      "grafico": "3 siluetas que se desvanecen y quedan 3 agentes.",
+      "tipo": "antes y después",
+      "cuerpos": [
+        "TF"
       ],
       "sesion": 2
     },
@@ -808,6 +869,66 @@
       "sesion": 2
     },
     {
+      "id": "AG01",
+      "bloque": "hook_partner",
+      "texto": "Haces la web, cobras una vez y no vuelves a cobrar a ese cliente.",
+      "nota": "Dolor, cansado.",
+      "grafico": "Una factura sola y luego meses vacíos.",
+      "tipo": "dolor",
+      "cuerpos": [
+        "PA"
+      ],
+      "sesion": 2
+    },
+    {
+      "id": "AG02",
+      "bloque": "hook_partner",
+      "texto": "Tu cliente te pide SEO y no tienes a nadie para escribir cada día.",
+      "nota": "Frustración real.",
+      "grafico": "Mensaje de cliente: '¿y el SEO?'.",
+      "tipo": "frustración",
+      "cuerpos": [
+        "PA"
+      ],
+      "sesion": 2
+    },
+    {
+      "id": "AG03",
+      "bloque": "hook_partner",
+      "texto": "Si haces webs para empresas, este vídeo es para ti.",
+      "nota": "Señala a cámara.",
+      "grafico": "Rótulo 'AGENCIAS Y DESARROLLADORES'.",
+      "tipo": "llamada a quién",
+      "cuerpos": [
+        "PA"
+      ],
+      "sesion": 2
+    },
+    {
+      "id": "AG04",
+      "bloque": "hook_partner",
+      "texto": "Cuando el cliente te pregunta por qué su web nueva no sale en Google.",
+      "nota": "Actúa: miras el móvil, resoplas.",
+      "grafico": "Rótulo 'POV' + WhatsApp del cliente.",
+      "tipo": "humor",
+      "cuerpos": [
+        "PA"
+      ],
+      "sesion": 2
+    },
+    {
+      "id": "AG05",
+      "bloque": "hook_partner",
+      "texto": "Cobra cada mes por las webs que ya has hecho.",
+      "nota": "Promesa, seguro.",
+      "grafico": "Calendario con euros cada mes.",
+      "tipo": "oferta",
+      "cuerpos": [
+        "PA"
+      ],
+      "sesion": 2
+    },
+    {
       "id": "PRB01",
       "bloque": "problema",
       "texto": "La mayoría de webs de empresa tienen el mismo problema: están paradas.",
@@ -968,6 +1089,54 @@
       "sesion": 1
     },
     {
+      "id": "EQ01",
+      "bloque": "equipo",
+      "texto": "Una agencia SEO es un equipo: alguien investiga, alguien escribe, alguien publica.",
+      "nota": "Tres dedos, uno por puesto.",
+      "grafico": "3 puestos: Investiga · Escribe · Publica, con una persona en cada uno.",
+      "sesion": 1
+    },
+    {
+      "id": "EQ02",
+      "bloque": "equipo",
+      "texto": "Y cada hora de ese equipo la pagas tú.",
+      "nota": "Señala a cámara en 'tú'.",
+      "grafico": "Taxímetro de euros corriendo.",
+      "sesion": 1
+    },
+    {
+      "id": "EQ03",
+      "bloque": "equipo",
+      "texto": "Nosotros pusimos un agente de IA en cada puesto.",
+      "nota": "Más energía.",
+      "grafico": "Cada persona se cambia por un agente.",
+      "sesion": 1
+    },
+    {
+      "id": "EQ04",
+      "bloque": "equipo",
+      "texto": "Más barato: no pagas horas.",
+      "nota": "Dedo 1.",
+      "grafico": "Rótulo 'MÁS BARATO'.",
+      "sesion": 1
+    },
+    {
+      "id": "EQ05",
+      "bloque": "equipo",
+      "texto": "Más rápido: se publica cada día, no cada mes.",
+      "nota": "Dedo 2, remarca 'cada día'.",
+      "grafico": "Rótulo 'MÁS RÁPIDO' + calendario.",
+      "sesion": 1
+    },
+    {
+      "id": "EQ06",
+      "bloque": "equipo",
+      "texto": "Y mejor: cada artículo responde a una búsqueda real de tu cliente.",
+      "nota": "Dedo 3, más lento.",
+      "grafico": "Rótulo 'MEJOR' + lupa sobre una búsqueda.",
+      "sesion": 1
+    },
+    {
       "id": "MEC02",
       "bloque": "mecanismo",
       "texto": "AutoAd: agentes de IA que trabajan el SEO de tu web.",
@@ -979,7 +1148,7 @@
       "id": "PAS01",
       "bloque": "mecanismo",
       "texto": "Paso uno: lo conectamos a tu web y le explicamos tu negocio.",
-      "nota": "Dedo 1. [CONFIRMAR qué se configura].",
+      "nota": "Dedo 1. Confirmado: en la alta analiza tu web y crea el perfil del negocio.",
       "grafico": "Enchufe web ↔ AutoAd.",
       "sesion": 1
     },
@@ -1144,6 +1313,54 @@
       "sesion": 2
     },
     {
+      "id": "PA01",
+      "bloque": "partners",
+      "texto": "AutoAd tiene un programa de partners para ti.",
+      "nota": "Explicativo.",
+      "grafico": "Logo AutoAd + 'Partners'.",
+      "sesion": 2
+    },
+    {
+      "id": "PA02",
+      "bloque": "partners",
+      "texto": "Tú instalas AutoAd en las webs de tus clientes.",
+      "nota": "Claro.",
+      "grafico": "Web del cliente ↔ AutoAd.",
+      "sesion": 2
+    },
+    {
+      "id": "PA03",
+      "bloque": "partners",
+      "texto": "Los ciento noventa y nueve euros de la instalación son para ti.",
+      "nota": "Remarca 'para ti'. [CONFIRMAR que las condiciones siguen vigentes].",
+      "grafico": "199 € entrando en tu cuenta.",
+      "sesion": 2
+    },
+    {
+      "id": "PA04",
+      "bloque": "partners",
+      "texto": "Y cada mes, un quince por ciento de lo que paga tu cliente, mientras siga.",
+      "nota": "Pausa en 'cada mes'. [CONFIRMAR condiciones].",
+      "grafico": "15 % repitiéndose mes a mes.",
+      "sesion": 2
+    },
+    {
+      "id": "PA05",
+      "bloque": "partners",
+      "texto": "Tu cliente publica artículos cada día, y tú no contratas a nadie.",
+      "nota": "Tranquilo.",
+      "grafico": "Artículos cayendo en la web del cliente.",
+      "sesion": 2
+    },
+    {
+      "id": "PA06",
+      "bloque": "partners",
+      "texto": "Diez clientes en el plan de ciento noventa y nueve: casi dos mil euros de instalaciones y unos trescientos al mes.",
+      "nota": "Despacio, son números. [CONFIRMAR condiciones].",
+      "grafico": "Cuenta: 10 × 199 € = 1.990 € · 10 × 15 % × 199 € ≈ 300 €/mes.",
+      "sesion": 2
+    },
+    {
       "id": "OFE10",
       "bloque": "oferta",
       "texto": "Hagamos números.",
@@ -1266,9 +1483,9 @@
     {
       "id": "OBJ05",
       "bloque": "objeciones",
-      "texto": "En la puesta en marcha lo configuramos con tu negocio y tus servicios.",
-      "nota": "[CONFIRMAR qué se configura].",
-      "grafico": "Ficha de negocio rellenándose.",
+      "texto": "En la puesta en marcha analizamos tu web y creamos el perfil de tu negocio.",
+      "nota": "Confirmado en la guía de instalación. Tranquilo, enumerando.",
+      "grafico": "Ficha de negocio rellenándose: Servicios · Público · Tono · Lo que no se puede decir.",
       "sesion": 1
     },
     {
@@ -1280,10 +1497,18 @@
       "sesion": 1
     },
     {
+      "id": "OBJ08",
+      "bloque": "objeciones",
+      "texto": "Y si quieres, revisas cada artículo antes de que se publique.",
+      "nota": "Confirmado (modo revisión). Mano abierta, opcional.",
+      "grafico": "Borrador con botón 'Aprobar'.",
+      "sesion": 1
+    },
+    {
       "id": "OBJ07",
       "bloque": "objeciones",
       "texto": "Funciona con WordPress y con las webs más habituales.",
-      "nota": "[CONFIRMAR compatibilidad].",
+      "nota": "[CONFIRMAR compatibilidad: Shopify está confirmado; WordPress y el resto, no].",
       "grafico": "Logos solo de plataformas confirmadas.",
       "sesion": 2
     },
@@ -1390,6 +1615,14 @@
       "nota": "Honesto.",
       "grafico": "'Sin rollos'.",
       "sesion": 1
+    },
+    {
+      "id": "CTP01",
+      "bloque": "cta",
+      "texto": "Pulsa el botón y te explico el programa en quince minutos.",
+      "nota": "CTA partners.",
+      "grafico": "Flecha al botón + 'Programa de partners'.",
+      "sesion": 2
     }
   ],
   "hooks_visuales": [
@@ -1517,6 +1750,13 @@
       "accion": "Miras el móvil en silencio unos segundos y lo giras a cámara.",
       "atrezzo": "Móvil",
       "edicion": "Pantalla '0 llamadas'.",
+      "sesion": 1
+    },
+    {
+      "id": "V19",
+      "accion": "Arrancas de un tirón tres pósits pegados a cámara: Investiga, Escribe, Publica.",
+      "atrezzo": "3 pósits escritos",
+      "edicion": "Cada pósit vuela y se convierte en el icono de un agente.",
       "sesion": 1
     }
   ],
@@ -1699,6 +1939,7 @@
         "OBJ04",
         "OBJ05",
         "OBJ06",
+        "OBJ08",
         "CTM02"
       ]
     },
@@ -1759,6 +2000,34 @@
         "DEM03",
         "DEM04",
         "CTB01"
+      ]
+    },
+    "TF": {
+      "etapa": "tofu",
+      "nombre": "El equipo de una agencia, en agentes",
+      "lineas": [
+        "EQ01",
+        "EQ02",
+        "EQ03",
+        "MEC10",
+        "EQ04",
+        "EQ05",
+        "EQ06",
+        "OFE11",
+        "CTT01"
+      ]
+    },
+    "PA": {
+      "etapa": "partner",
+      "nombre": "Programa de partners",
+      "lineas": [
+        "PA01",
+        "PA02",
+        "PA03",
+        "PA04",
+        "PA05",
+        "PA06",
+        "CTP01"
       ]
     }
   },
@@ -2045,6 +2314,54 @@
       "etapa": "bofu",
       "conjunto": "Retargeting · BOFU",
       "fase": "lanzamiento"
+    },
+    {
+      "id": "AD30",
+      "hook": "T31",
+      "visual": "V19",
+      "cuerpo": "TF",
+      "etapa": "tofu",
+      "conjunto": "TOFU 2 · No somos agencia",
+      "fase": "lanzamiento",
+      "omitir": [
+        "EQ01"
+      ]
+    },
+    {
+      "id": "AD31",
+      "hook": "T32",
+      "visual": "V02",
+      "cuerpo": "TF",
+      "etapa": "tofu",
+      "conjunto": "TOFU 2 · No somos agencia",
+      "fase": "lanzamiento"
+    },
+    {
+      "id": "AD32",
+      "hook": "AG01",
+      "visual": "V14",
+      "cuerpo": "PA",
+      "etapa": "partner",
+      "conjunto": "PARTNERS · Agencias y desarrolladores",
+      "fase": "partners"
+    },
+    {
+      "id": "AD33",
+      "hook": "AG02",
+      "visual": "V18",
+      "cuerpo": "PA",
+      "etapa": "partner",
+      "conjunto": "PARTNERS · Agencias y desarrolladores",
+      "fase": "partners"
+    },
+    {
+      "id": "AD34",
+      "hook": "AG04",
+      "visual": "V11",
+      "cuerpo": "PA",
+      "etapa": "partner",
+      "conjunto": "PARTNERS · Agencias y desarrolladores",
+      "fase": "partners"
     }
   ],
   "hooks_reserva": {
@@ -2064,7 +2381,10 @@
       "T26",
       "T27",
       "T29",
-      "T30"
+      "T30",
+      "T33",
+      "T34",
+      "T35"
     ],
     "mofu": [
       "M04",
@@ -2082,6 +2402,10 @@
       "B08",
       "B09",
       "B10"
+    ],
+    "partner": [
+      "AG03",
+      "AG05"
     ]
   }
 }
